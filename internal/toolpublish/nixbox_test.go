@@ -120,7 +120,9 @@ func TestNixboxBuildSmokesWithItsOwnScriptAndLabelsTheClosure(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	if len(roots) != len(lock.Platforms["amd64"].Roots)+8 || !strings.HasSuffix(roots["git"], "-git-minimal-2.56.0") || strings.Contains(roots["git"], "/") {
+	git := lock.Platforms["amd64"].Roots["git"]
+	base := git[strings.LastIndex(git, "/")+1:]
+	if len(roots) != len(lock.Platforms["amd64"].Roots)+8 || roots["git"] != base || strings.Contains(roots["git"], "/") {
 		t.Fatalf("%v", roots)
 	}
 	if _, err = f.adapter().Push(m, nixboxLockPath, r); err != nil {
