@@ -1,99 +1,309 @@
 {
- "nixpkgs_rev": "619c39f6eac5d1ed6b8f073a9414baf7034b2356",
+ "nixpkgs_rev": "ebe7efa7572dcf8cac6afe2bba35317d69a76aa6",
  "platforms": {
   "amd64": {
-   "/nix/store/18jady12x8j4qrfw0kbkasd4mkqdq658-publicsuffix-list-0-unstable-2026-09-02": {
-    "attr": "publicsuffix-list",
+   "/nix/store/0xv35fl53r5j8l99wcxqy417bx98ldn1-pcre2-10.49": {
+    "attr": "pcre2",
     "license": [
-     "MPL-2.0"
+     "BSD-3-Clause"
     ]
    },
-   "/nix/store/1js9hd8akc5wkcawcfza7fx72cldp696-libfido2-1.17.0": {
-    "attr": "libfido2",
+   "/nix/store/10nl9ih4hxg0kczidsx5z9j0kjw4gzgl-db-4.8.30": {
+    "attr": "db48",
     "license": [
-     "BSD-2-Clause"
+     "Sleepycat"
     ]
    },
-   "/nix/store/1s8bxpyfc3faqvdvr5hlv5bbf6zp49nj-krb5-1.22.2-lib": {
-    "attr": "krb5",
+   "/nix/store/1cyiaq51190ixf0i9zs3rk4wqrfcxsvl-bash-5.3p20": {
+    "attr": "bashNonInteractive",
     "license": [
-     "MIT"
+     "GPL-3.0-or-later"
     ]
    },
-   "/nix/store/25svpf3rdkvkc43f0zp59j5g1wjlmfp5-keyutils-1.6.3-lib": {
-    "attr": "keyutils",
+   "/nix/store/1nlgh3gk1lyn59d1zcw71ksp0x2a15ih-libssh2-1.11.1": {
+    "attr": "libssh2",
+    "license": [
+     "BSD-3-Clause"
+    ]
+   },
+   "/nix/store/2lqi7mplj6pnns70jgc17wlx8smj20zn-curl-8.23.0": {
+    "attr": "curl",
+    "license": [
+     "curl"
+    ]
+   },
+   "/nix/store/2vk2zh922p1zz1gpmpx7p57hn4pcmqgx-acl-2.4.0": {
+    "attr": "acl",
     "license": [
      "GPL-2.0-or-later"
     ]
    },
-   "/nix/store/2a69456iqj6rzzc2ys7l2yypsv1w6l5m-zstd-1.5.7": {
+   "/nix/store/3fpypqjc14mk3ijpibayff6kcyw4vaqn-gnugrep-3.12": {
+    "attr": "gnugrep",
+    "license": [
+     "GPL-3.0-or-later"
+    ]
+   },
+   "/nix/store/3ma8m34s3af5azc8jc6dpl6dgqscylja-libpsl-0.23.3": {
+    "attr": "libpsl",
+    "license": [
+     "MIT"
+    ]
+   },
+   "/nix/store/4xqn7w1bzyqq6sbdwsa2kq6718vj9f6g-gcc-16.2.0-lib": {
+    "attr": "stdenv.cc.cc",
+    "license": [
+     "GPL-3.0-or-later"
+    ]
+   },
+   "/nix/store/59xjwn1gim9ig7vq4fsad01rkmz31ry2-nss-cacert-3.131.1": {
+    "attr": "cacert",
+    "license": [
+     "MPL-2.0"
+    ]
+   },
+   "/nix/store/5yk9i4x442q0gi3xhjwlkmzq30m8dxmr-xgcc-16.2.0-libgcc": {
+    "attr": null,
+    "license": null
+   },
+   "/nix/store/6bx94kba7kj125jmbr5y5rnq87jg3ld3-linux-pam-1.7.2": {
+    "attr": "linux-pam",
+    "license": [
+     "BSD-3-Clause"
+    ]
+   },
+   "/nix/store/6c0bllhzq9ir08cq527vcf7jdrlffwp1-pcsclite-2.5.3-lib": {
+    "attr": "pcsclite",
+    "license": [
+     "BSD-3-Clause"
+    ]
+   },
+   "/nix/store/754mnxiiif3q5jm5qvczm0a0d50bp9zf-glibc-2.44-57": {
+    "attr": "glibc",
+    "license": [
+     "LGPL-2.0-or-later"
+    ]
+   },
+   "/nix/store/7m9w9ky019p9sbcbxjgygnx3n8rif52q-libcap-ng-0.9.6": {
+    "attr": "libcap_ng",
+    "license": [
+     "LGPL-2.1"
+    ]
+   },
+   "/nix/store/844lgl1fhgymzqxjsls9wnpmk6lxnzw8-zlib-ng-2.3.3": {
+    "attr": "zlib-ng",
+    "license": [
+     "Zlib"
+    ]
+   },
+   "/nix/store/866jqp0asaxp6sgn95jd244s6jg71cq2-nghttp3-1.19.0": {
+    "attr": "nghttp3",
+    "license": [
+     "MIT"
+    ]
+   },
+   "/nix/store/b253wy7sgbblarhmxi37ndcv7vplharn-audit-4.2.1-lib": {
+    "attr": "audit",
+    "license": [
+     "GPL-2.0-or-later"
+    ]
+   },
+   "/nix/store/b595iz5p53fs9lgf9204vrcmis10b2pp-libidn2-2.3.8": {
+    "attr": "libidn2",
+    "license": [
+     "LGPL-3.0-or-later",
+     "GPL-2.0-or-later",
+     "GPL-3.0-or-later"
+    ]
+   },
+   "/nix/store/c01kz6kjykhdzdj9ghb8gq7mprdd1jp4-xxhash-0.8.4": {
+    "attr": "xxhash",
+    "license": [
+     "BSD-2-Clause",
+     "GPL-2.0-or-later"
+    ]
+   },
+   "/nix/store/c8gzfzrcv7ydjj3lwhyai2v0r6rv7j76-xz-5.8.4": {
+    "attr": "xz",
+    "license": [
+     "GPL-2.0-or-later",
+     "LGPL-2.1-or-later"
+    ]
+   },
+   "/nix/store/chbc3fmijyvb0nb60llgvdd9x7m71lm3-zlib-1.4": {
+    "attr": "zlib",
+    "license": [
+     "Zlib"
+    ]
+   },
+   "/nix/store/clq9dqh863jnyl7rl9m1zk5vaq7ijlsy-gcc-16.2.0-libgcc": {
+    "attr": "stdenv.cc.cc",
+    "license": [
+     "GPL-3.0-or-later"
+    ]
+   },
+   "/nix/store/d13gwzg3lwha2vp1gmkmx05xr75ar1ym-nghttp2-1.70.0-lib": {
+    "attr": "nghttp2",
+    "license": [
+     "MIT"
+    ]
+   },
+   "/nix/store/f2i0dpmh1pbk1mbjn4kbp1ddixm946ma-libunistring-1.4.2": {
+    "attr": "libunistring",
+    "license": [
+     "LGPL-3.0-or-later"
+    ]
+   },
+   "/nix/store/f2ngpnv53r00jjwxbzx0ik9nkg7x32h1-brotli-1.2.1-lib": {
+    "attr": "brotli",
+    "license": [
+     "MIT"
+    ]
+   },
+   "/nix/store/fqmshcflvkmjci4si5701xp971dbzia4-zstd-1.5.7-bin": {
     "attr": "zstd.bin",
     "license": [
      "BSD-3-Clause"
     ]
    },
-   "/nix/store/2f32l9p6dchas8d1gbybzqvx2mnfinww-lz4-1.10.0-lib": {
+   "/nix/store/g57zg1bh6jvpzvzdpn0x6dlkcdfh55wm-coreutils-9.12": {
+    "attr": "coreutils",
+    "license": [
+     "GPL-3.0-or-later"
+    ]
+   },
+   "/nix/store/gp14223avm3fd25zgid3fz9pgv6bzd08-libcbor-0.14.1": {
+    "attr": "libcbor",
+    "license": [
+     "MIT"
+    ]
+   },
+   "/nix/store/hjp9w5pp7dz8razs76vq9vmgaa05qgmz-rsync-3.5.2": {
+    "attr": "rsync",
+    "license": [
+     "GPL-3.0-or-later"
+    ]
+   },
+   "/nix/store/hx5r3zg73amm5xdw4wjqnyxp9lls3n7z-lz4-1.10.0-lib": {
     "attr": "lz4",
     "license": [
      "BSD-2-Clause",
      "GPL-2.0-or-later"
     ]
    },
-   "/nix/store/2slk4gxc605zqc9k3spzlli96vql7m14-nghttp2-1.70.0-lib": {
-    "attr": "nghttp2",
+   "/nix/store/jmxm3v4nd733hzc03sp4hwy51050wkd2-gmp-with-cxx-6.3.0": {
+    "attr": null,
+    "license": null
+   },
+   "/nix/store/k9j95q6b9888dhfj4ymxxjh2m3ibdsyp-zstd-1.5.7": {
+    "attr": "zstd.bin",
     "license": [
-     "MIT"
+     "BSD-3-Clause"
     ]
    },
-   "/nix/store/2zxs4qj22xcdnp4nbf5mqxwq7iq1c6r3-rsync-3.5.0": {
-    "attr": "rsync",
+   "/nix/store/lzba66c98p70xa5krk0kwm6fldcx9nj2-less-710": {
+    "attr": "less",
     "license": [
      "GPL-3.0-or-later"
     ]
    },
-   "/nix/store/3h4ifcg10i9j0kj5c0cmas23v15pc7cl-openssl-3.5.9": {
-    "attr": "openssl",
+   "/nix/store/mr8ndhvq9rgvrvhm4jl7wkfnfi9270f3-attr-2.6.0": {
+    "attr": "attr",
     "license": [
-     "Apache-2.0"
+     "GPL-2.0-or-later"
     ]
    },
-   "/nix/store/3mc4ncapda9b1abkkwaj2b2jls5v3nqw-zlib-ng-2.3.3": {
-    "attr": "zlib-ng",
+   "/nix/store/nggxyzmhlyxk39byfkzcfvs1jp0dswci-ncurses-6.6": {
+    "attr": "ncurses",
     "license": [
-     "Zlib"
+     "MIT"
     ]
    },
-   "/nix/store/40ixrl4ppcv6xa7r17pqxrllb9wj3b6s-expat-2.9.0": {
+   "/nix/store/ns4iwrx8zp27riwibblhr4ff0rscqcxb-krb5-1.22.3-lib": {
+    "attr": "krb5",
+    "license": [
+     "MIT"
+    ]
+   },
+   "/nix/store/p3sfbdzklgli8yigl061dgklj1ik4akl-expat-2.10.0": {
     "attr": "expat",
     "license": [
      "MIT"
     ]
    },
-   "/nix/store/4dyfcf97ajakj4v9kkbg551025d88z5f-libedit-20260508-3.1": {
+   "/nix/store/pcmrarcrq6rxn9xrcqwv5rmgw3fgfqfs-publicsuffix-list-0-unstable-2026-10-22": {
+    "attr": "publicsuffix-list",
+    "license": [
+     "MPL-2.0"
+    ]
+   },
+   "/nix/store/r23qsbps4sb87yqai9sq79na88bk2rld-ngtcp2-1.26.0": {
+    "attr": "ngtcp2",
+    "license": [
+     "MIT"
+    ]
+   },
+   "/nix/store/r8ifq0dl070z8namhk6mirxschy9lc8a-openssh-10.6p2": {
+    "attr": "openssh",
+    "license": [
+     "BSD-2-Clause"
+    ]
+   },
+   "/nix/store/riyapa7ii5bv910nr7gcdb5qz37371zw-openssl-3.5.9": {
+    "attr": "openssl",
+    "license": [
+     "Apache-2.0"
+    ]
+   },
+   "/nix/store/sp4vx72kdbsnk48h9rpvlfvdh5mcz1nh-libedit-20260508-3.1": {
     "attr": "libedit",
     "license": [
      "BSD-3-Clause"
     ]
    },
-   "/nix/store/4r0d1hm8458zz59xrh22ga2p0nkwvbpy-libunistring-1.4.2": {
-    "attr": "libunistring",
+   "/nix/store/v6pydhs19nypcdi5152lrk29fd7p6cba-popt-1.19": {
+    "attr": "popt",
     "license": [
-     "LGPL-3.0-or-later"
+     "MIT"
     ]
    },
-   "/nix/store/4vdll3ayvj82s2x722w9jzh1vqh6qj6p-libxcrypt-4.5.2": {
+   "/nix/store/xk4m40bir79r77dpd4fhn07mqglby6mx-gnused-4.10": {
+    "attr": "gnused",
+    "license": [
+     "GPL-3.0-or-later"
+    ]
+   },
+   "/nix/store/ydzj225sm90dyypy54s31f20iidv3nw9-libxcrypt-4.5.2": {
     "attr": "libxcrypt",
     "license": [
      "LGPL-2.1-or-later"
     ]
    },
-   "/nix/store/5fqzqh8jg38w6m3xn76gymn44n0n5bwm-gettext-1.0": {
+   "/nix/store/yny85c6c9zy1kgyqgzyz1s08dxd9xv7i-git-minimal-2.56.1": {
+    "attr": "gitMinimal",
+    "license": [
+     "GPL-2.0-only"
+    ]
+   },
+   "/nix/store/ys2z6akjkbq07yzzn105dx7jl4g5a1ps-libfido2-1.17.0": {
+    "attr": "libfido2",
+    "license": [
+     "BSD-2-Clause"
+    ]
+   },
+   "/nix/store/yyc22pkw4x9mm3dii976naff935669zb-gettext-1.0": {
     "attr": "gettext",
     "license": [
      "GPL-2.0-or-later"
     ]
    },
-   "/nix/store/5j2w6s0j5jnjdb07qcgka29lblnrszrf-systemd-minimal-libs-262": {
+   "/nix/store/z6j4j9x26mjfkwv4hfzvzp3k4xvaisj4-keyutils-1.6.3-lib": {
+    "attr": "keyutils",
+    "license": [
+     "GPL-2.0-or-later"
+    ]
+   },
+   "/nix/store/zcaw1i3b7xqkg5pxl26q2pk50vkxsyc1-systemd-minimal-libs-262.2": {
     "attr": "systemdLibs",
     "license": [
      "BSD-2-Clause",
@@ -105,270 +315,230 @@
      "MIT-0",
      "OFL-1.1",
      "publicDomain"
-    ]
-   },
-   "/nix/store/5n1qsd423q10dlscj3k4np04imfv4nm2-xz-5.8.4": {
-    "attr": "xz",
-    "license": [
-     "GPL-2.0-or-later",
-     "LGPL-2.1-or-later"
-    ]
-   },
-   "/nix/store/5sgjjiqn90zmvlvlgadw7ss00nn3hpjb-gnugrep-3.12": {
-    "attr": "gnugrep",
-    "license": [
-     "GPL-3.0-or-later"
-    ]
-   },
-   "/nix/store/5smwg3fcf30jd7f1ga6imjaipbj0i0k9-gmp-with-cxx-6.3.0": {
-    "attr": null,
-    "license": null
-   },
-   "/nix/store/5wyaj1kvkxbbscz6innrh6yjjkdq4qmk-openssh-10.6p1": {
-    "attr": "openssh",
-    "license": [
-     "BSD-2-Clause"
-    ]
-   },
-   "/nix/store/80v5n8kdscr9r2ls8h72s8ppwmccwrgm-xgcc-16.2.0-libgcc": {
-    "attr": null,
-    "license": null
-   },
-   "/nix/store/a50ml7za6h61m4mv4cdbvkl33c6sx5yn-coreutils-9.12": {
-    "attr": "coreutils",
-    "license": [
-     "GPL-3.0-or-later"
-    ]
-   },
-   "/nix/store/adz753psjvfr4j597fprrh4p0cvjylx9-ncurses-6.6": {
-    "attr": "ncurses",
-    "license": [
-     "MIT"
-    ]
-   },
-   "/nix/store/ajn83h1fdvxjv69fg1fpi6wcmhbkmzh3-linux-pam-1.7.2": {
-    "attr": "linux-pam",
-    "license": [
-     "BSD-3-Clause"
-    ]
-   },
-   "/nix/store/d56p3jpksslx6pqypzl53xidcxxrz2kc-nss-cacert-3.131.1": {
-    "attr": "cacert",
-    "license": [
-     "MPL-2.0"
-    ]
-   },
-   "/nix/store/gr73qzw1bdv8gwxmkc7swrcbkf2jwar1-popt-1.19": {
-    "attr": "popt",
-    "license": [
-     "MIT"
-    ]
-   },
-   "/nix/store/hasnvc0j36gg6qrdsfcx7yivx3c2bpqr-bash-5.3p20": {
-    "attr": "bashNonInteractive",
-    "license": [
-     "GPL-3.0-or-later"
-    ]
-   },
-   "/nix/store/hzr6xd6i4hxax19mj165p8nsy5n8l6ci-attr-2.6.0": {
-    "attr": "attr",
-    "license": [
-     "GPL-2.0-or-later"
-    ]
-   },
-   "/nix/store/i3fb4p14jn3xmj5kyvzxsaksd6i5dw8v-libpsl-0.23.3": {
-    "attr": "libpsl",
-    "license": [
-     "MIT"
-    ]
-   },
-   "/nix/store/j2bgw36d5qjjq48bk48v692bd01dz2ff-libssh2-1.11.1": {
-    "attr": "libssh2",
-    "license": [
-     "BSD-3-Clause"
-    ]
-   },
-   "/nix/store/j7nqmiia4h15b5gsqjdv091nsg9i1axp-acl-2.4.0": {
-    "attr": "acl",
-    "license": [
-     "GPL-2.0-or-later"
-    ]
-   },
-   "/nix/store/jyl4vqdxhjak7mw52vq4sscra2mk5yli-ngtcp2-1.23.0": {
-    "attr": "ngtcp2",
-    "license": [
-     "MIT"
-    ]
-   },
-   "/nix/store/kp68n1q6r8lzpf5mxjmfasn3zq2pql4x-zlib-1.3.2": {
-    "attr": "zlib",
-    "license": [
-     "Zlib"
-    ]
-   },
-   "/nix/store/m9y00qgmfbzvlffgbx0hi5hc38dps46q-pcre2-10.49": {
-    "attr": "pcre2",
-    "license": [
-     "BSD-3-Clause"
-    ]
-   },
-   "/nix/store/mkzp61qar527mf0fxhhykj76zlrvn5vk-pcsclite-2.5.2-lib": {
-    "attr": "pcsclite",
-    "license": [
-     "BSD-3-Clause"
-    ]
-   },
-   "/nix/store/myhwfdgqm39yms5clinafii9i1nmq43h-gcc-16.2.0-lib": {
-    "attr": "stdenv.cc.cc",
-    "license": [
-     "GPL-3.0-or-later"
-    ]
-   },
-   "/nix/store/nfhj1jkry4n6wjg5nmrfjr1v9pa7vscp-less-710": {
-    "attr": "less",
-    "license": [
-     "GPL-3.0-or-later"
-    ]
-   },
-   "/nix/store/qk6cz4ba571znqrsyhma192y8h50yi05-gcc-16.2.0-libgcc": {
-    "attr": "stdenv.cc.cc",
-    "license": [
-     "GPL-3.0-or-later"
-    ]
-   },
-   "/nix/store/r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57": {
-    "attr": "glibc",
-    "license": [
-     "LGPL-2.0-or-later"
-    ]
-   },
-   "/nix/store/r7gc1i2zv83m9pryidpdk1wdav72sg5s-audit-4.2.1-lib": {
-    "attr": "audit",
-    "license": [
-     "GPL-2.0-or-later"
-    ]
-   },
-   "/nix/store/raag8qjvm4gxm451hfm7qb6xjas4yig7-git-minimal-2.56.0": {
-    "attr": "gitMinimal",
-    "license": [
-     "GPL-2.0-only"
-    ]
-   },
-   "/nix/store/rapxnw8qqv47psglrgfd2yg48rhzfpmz-db-4.8.30": {
-    "attr": "db48",
-    "license": [
-     "Sleepycat"
-    ]
-   },
-   "/nix/store/rgkgahpq277k2ak1zdxhi72k3093r62k-xxhash-0.8.3": {
-    "attr": "xxhash",
-    "license": [
-     "BSD-2-Clause",
-     "GPL-2.0-or-later"
-    ]
-   },
-   "/nix/store/rwq5g35321vg407qwg7ynsqfz77iyrrp-libidn2-2.3.8": {
-    "attr": "libidn2",
-    "license": [
-     "LGPL-3.0-or-later",
-     "GPL-2.0-or-later",
-     "GPL-3.0-or-later"
-    ]
-   },
-   "/nix/store/s4fkp2js2vg64a8z66gs42afrmyh82s4-zstd-1.5.7-bin": {
-    "attr": "zstd.bin",
-    "license": [
-     "BSD-3-Clause"
-    ]
-   },
-   "/nix/store/siq8wjazhghwjgwvdl4zcy2p351p3kvq-libcbor-0.14.0": {
-    "attr": "libcbor",
-    "license": [
-     "MIT"
-    ]
-   },
-   "/nix/store/sx0fyd6228r3m84d5bccs6d5kz81lh9n-brotli-1.2.1-lib": {
-    "attr": "brotli",
-    "license": [
-     "MIT"
-    ]
-   },
-   "/nix/store/sx5f2g42i3p6k5s0wfng4j98q6zgmzdp-nghttp3-1.18.0": {
-    "attr": "nghttp3",
-    "license": [
-     "MIT"
-    ]
-   },
-   "/nix/store/wlwfib24sapw01gny10balapq1pakz10-libcap-ng-0.9.6": {
-    "attr": "libcap_ng",
-    "license": [
-     "LGPL-2.1"
-    ]
-   },
-   "/nix/store/x275j18p7dx6kv7vfj45saapbhbljia4-gnused-4.10": {
-    "attr": "gnused",
-    "license": [
-     "GPL-3.0-or-later"
-    ]
-   },
-   "/nix/store/ykyk7ajsw31ybw4yq72pa4a6xp7jl3zs-curl-8.23.0": {
-    "attr": "curl",
-    "license": [
-     "curl"
     ]
    }
   },
   "arm64": {
-   "/nix/store/0hhgbij2wvdb35m9awyd6n90jd1rxx82-gcc-16.2.0-libgcc": {
-    "attr": "stdenv.cc.cc",
+   "/nix/store/0cj03jz30pbn4spjb75vxjba5b8q47cs-zlib-1.4": {
+    "attr": "zlib",
     "license": [
-     "GPL-3.0-or-later"
+     "Zlib"
     ]
    },
-   "/nix/store/1q857rs68rs3gijls9wdnsjqnwnv5zd8-glibc-2.44-57": {
-    "attr": "glibc",
-    "license": [
-     "LGPL-2.0-or-later"
-    ]
-   },
-   "/nix/store/1r8dpvcp6g026ms2kqvdr7rrfcprwibx-nghttp2-1.70.0-lib": {
-    "attr": "nghttp2",
+   "/nix/store/143yqrxl879mbqmx90npp88m6i6lhs5r-brotli-1.2.1-lib": {
+    "attr": "brotli",
     "license": [
      "MIT"
     ]
    },
-   "/nix/store/3d5m1h0n001na0ksapl8ngla4mnv8ay0-libcap-ng-0.9.6": {
-    "attr": "libcap_ng",
-    "license": [
-     "LGPL-2.1"
-    ]
-   },
-   "/nix/store/3dgwmrm76gg1l53n4axckf990q2n0fqk-gettext-1.0": {
-    "attr": "gettext",
-    "license": [
-     "GPL-2.0-or-later"
-    ]
-   },
-   "/nix/store/3vmljzi06qk09g2zf3v72f4iqlpjrj1k-zstd-1.5.7-bin": {
-    "attr": "zstd.bin",
-    "license": [
-     "BSD-3-Clause"
-    ]
-   },
-   "/nix/store/44rpaiwlpdc4fc260b0pf9r42nrhp5p9-openssh-10.6p1": {
-    "attr": "openssh",
-    "license": [
-     "BSD-2-Clause"
-    ]
-   },
-   "/nix/store/4cfiirzwpv2g6nnmkd4k98frdynzb7nb-xz-5.8.4": {
+   "/nix/store/2g0x1888rirw32hwnla2shi3g1qjw0ha-xz-5.8.4": {
     "attr": "xz",
     "license": [
      "GPL-2.0-or-later",
      "LGPL-2.1-or-later"
     ]
    },
-   "/nix/store/50cx9dj584m2zhfjy5qkcqphap07hjmi-systemd-minimal-libs-262": {
+   "/nix/store/39xal23hc5zb3w1m40d7kjz1z4sdpdnp-openssl-3.5.9": {
+    "attr": "openssl",
+    "license": [
+     "Apache-2.0"
+    ]
+   },
+   "/nix/store/3zqj4gjcq5y3dnbgl2y6nsyhzkbnp0di-libedit-20260508-3.1": {
+    "attr": "libedit",
+    "license": [
+     "BSD-3-Clause"
+    ]
+   },
+   "/nix/store/45ij0jgvihmcyf2bzhx9mq3vy9clwh6n-publicsuffix-list-0-unstable-2026-10-22": {
+    "attr": "publicsuffix-list",
+    "license": [
+     "MPL-2.0"
+    ]
+   },
+   "/nix/store/6wmcrqm9wdy7y7yvqa1171qc5ng6vwc9-gmp-with-cxx-6.3.0": {
+    "attr": null,
+    "license": null
+   },
+   "/nix/store/6z3zix2dc0c7h5dyvbgwbbv3s3m7gfc7-libcbor-0.14.1": {
+    "attr": "libcbor",
+    "license": [
+     "MIT"
+    ]
+   },
+   "/nix/store/75wcbpqsd6rz5gpb3ckkiqr1zdjg2ql7-ncurses-6.6": {
+    "attr": "ncurses",
+    "license": [
+     "MIT"
+    ]
+   },
+   "/nix/store/7vkkfpyfh7h96xapfqsnk3m6g998q17c-nss-cacert-3.131.1": {
+    "attr": "cacert",
+    "license": [
+     "MPL-2.0"
+    ]
+   },
+   "/nix/store/80cz6fzgn3qg0saqcp3031gjf9giwg31-git-minimal-2.56.1": {
+    "attr": "gitMinimal",
+    "license": [
+     "GPL-2.0-only"
+    ]
+   },
+   "/nix/store/8ng5wbm0348k77cl3rks24svxyr69b86-curl-8.23.0": {
+    "attr": "curl",
+    "license": [
+     "curl"
+    ]
+   },
+   "/nix/store/8v79ka7milv96y9paibzvpbrk78ix8v5-audit-4.2.1-lib": {
+    "attr": "audit",
+    "license": [
+     "GPL-2.0-or-later"
+    ]
+   },
+   "/nix/store/9f160hmzyg2a07ip6x10d5c9xw13sma2-libxcrypt-4.5.2": {
+    "attr": "libxcrypt",
+    "license": [
+     "LGPL-2.1-or-later"
+    ]
+   },
+   "/nix/store/alcdz42gi6x1ybq94cfrvcvpag5a7ch3-libssh2-1.11.1": {
+    "attr": "libssh2",
+    "license": [
+     "BSD-3-Clause"
+    ]
+   },
+   "/nix/store/apcimbbs8ww6dsnj9f68r2cnwqxcly35-pcsclite-2.5.3-lib": {
+    "attr": "pcsclite",
+    "license": [
+     "BSD-3-Clause"
+    ]
+   },
+   "/nix/store/b575akw39qsjrmbhw4mi8q6zlgjyl399-zlib-ng-2.3.3": {
+    "attr": "zlib-ng",
+    "license": [
+     "Zlib"
+    ]
+   },
+   "/nix/store/bx145wfrm0pw4rl3j5blc3l9v7nha2lj-gnused-4.10": {
+    "attr": "gnused",
+    "license": [
+     "GPL-3.0-or-later"
+    ]
+   },
+   "/nix/store/cykzwfz96q14rp8byakkn39dipgbn2f7-less-710": {
+    "attr": "less",
+    "license": [
+     "GPL-3.0-or-later"
+    ]
+   },
+   "/nix/store/dvfy34wl81q6zf72gb22nh30ca877ipy-krb5-1.22.3-lib": {
+    "attr": "krb5",
+    "license": [
+     "MIT"
+    ]
+   },
+   "/nix/store/fb9k5vj51n3anv86i0cbq7p8bn95x1vi-coreutils-9.12": {
+    "attr": "coreutils",
+    "license": [
+     "GPL-3.0-or-later"
+    ]
+   },
+   "/nix/store/fm9w5f5y98hsly0m0mvc621mly66a3bp-gcc-16.2.0-libgcc": {
+    "attr": "stdenv.cc.cc",
+    "license": [
+     "GPL-3.0-or-later"
+    ]
+   },
+   "/nix/store/fmsmgn2li8xjnkxamyw0m8glw38r428s-gnugrep-3.12": {
+    "attr": "gnugrep",
+    "license": [
+     "GPL-3.0-or-later"
+    ]
+   },
+   "/nix/store/hy7fzjhsff31gjwal5698s4lsn3w82k4-ngtcp2-1.26.0": {
+    "attr": "ngtcp2",
+    "license": [
+     "MIT"
+    ]
+   },
+   "/nix/store/i4a62v7c32w2v7wdfpk2bsvg569wvv2f-pcre2-10.49": {
+    "attr": "pcre2",
+    "license": [
+     "BSD-3-Clause"
+    ]
+   },
+   "/nix/store/i5cwixqz8lr9r78gl00wi6a1nmdglrva-acl-2.4.0": {
+    "attr": "acl",
+    "license": [
+     "GPL-2.0-or-later"
+    ]
+   },
+   "/nix/store/j4bf6knbhwlfdpza0814sgvjmnzmz2d7-linux-pam-1.7.2": {
+    "attr": "linux-pam",
+    "license": [
+     "BSD-3-Clause"
+    ]
+   },
+   "/nix/store/jlv2id1di0cfxzxj38p96w02n2x1s30k-keyutils-1.6.3-lib": {
+    "attr": "keyutils",
+    "license": [
+     "GPL-2.0-or-later"
+    ]
+   },
+   "/nix/store/jn85zhi0wmnd9hbwn718wcilqiywyvsz-zstd-1.5.7-bin": {
+    "attr": "zstd.bin",
+    "license": [
+     "BSD-3-Clause"
+    ]
+   },
+   "/nix/store/kv7zvami754wva4ddszyy5p5dnzxa9jd-glibc-2.44-57": {
+    "attr": "glibc",
+    "license": [
+     "LGPL-2.0-or-later"
+    ]
+   },
+   "/nix/store/l96jpfmm7v07bh801hxrlq388vgl7gd6-rsync-3.5.2": {
+    "attr": "rsync",
+    "license": [
+     "GPL-3.0-or-later"
+    ]
+   },
+   "/nix/store/lncm0dqzyvm284qjd7vq74hx8ib8xbz6-expat-2.10.0": {
+    "attr": "expat",
+    "license": [
+     "MIT"
+    ]
+   },
+   "/nix/store/m83p3q40w6icxnwa4yj3if8bx83dh7r8-libcap-ng-0.9.6": {
+    "attr": "libcap_ng",
+    "license": [
+     "LGPL-2.1"
+    ]
+   },
+   "/nix/store/nax898prlh4dw1p11gbyn2sgmy66fwwh-libfido2-1.17.0": {
+    "attr": "libfido2",
+    "license": [
+     "BSD-2-Clause"
+    ]
+   },
+   "/nix/store/nxjb0rqafalciz3v5w8916xkjnjwws07-util-linux-minimal-2.42.4-login": {
+    "attr": null,
+    "license": null
+   },
+   "/nix/store/p0yb65rampmlaal91l6894afsi1yrcf6-popt-1.19": {
+    "attr": "popt",
+    "license": [
+     "MIT"
+    ]
+   },
+   "/nix/store/p48i8r1f56nis1a60wh3vy36cxxmps4i-gettext-1.0": {
+    "attr": "gettext",
+    "license": [
+     "GPL-2.0-or-later"
+    ]
+   },
+   "/nix/store/p9s3949pn0921ppbcadhnr6pkgq01jlj-systemd-minimal-libs-262.2": {
     "attr": "systemdLibs",
     "license": [
      "BSD-2-Clause",
@@ -382,260 +552,90 @@
      "publicDomain"
     ]
    },
-   "/nix/store/5yv04945c9sx22h47ckz4vl3jkjqnmcb-gnused-4.10": {
-    "attr": "gnused",
-    "license": [
-     "GPL-3.0-or-later"
-    ]
-   },
-   "/nix/store/6bh157933k1lknlsphk8x2bv42zpa35h-ngtcp2-1.23.0": {
-    "attr": "ngtcp2",
-    "license": [
-     "MIT"
-    ]
-   },
-   "/nix/store/6iyxidgw801ibiaxsbl1y33a1rfh5pw6-gmp-with-cxx-6.3.0": {
-    "attr": null,
-    "license": null
-   },
-   "/nix/store/7dwc9h9kw4d3q2536h9yrwpaknx8rbfb-gnugrep-3.12": {
-    "attr": "gnugrep",
-    "license": [
-     "GPL-3.0-or-later"
-    ]
-   },
-   "/nix/store/9k16vs4qj1c8p142g4ra30k0swf2hf7k-publicsuffix-list-0-unstable-2026-09-02": {
-    "attr": "publicsuffix-list",
-    "license": [
-     "MPL-2.0"
-    ]
-   },
-   "/nix/store/9lvlihnvvwdnjc0bmha7v1rgx9i9pcyk-xgcc-16.2.0-libgcc": {
-    "attr": null,
-    "license": null
-   },
-   "/nix/store/9mfhqszzd8cz0si8pg1cdjid35zpy9bm-zstd-1.5.7": {
-    "attr": "zstd.bin",
-    "license": [
-     "BSD-3-Clause"
-    ]
-   },
-   "/nix/store/avdsjbxcpih48gxjbcyxnp1k5pf1jsw3-audit-4.2.1-lib": {
-    "attr": "audit",
-    "license": [
-     "GPL-2.0-or-later"
-    ]
-   },
-   "/nix/store/awhzch45pzazbqpcnx2ikrkyysg5spdd-libcbor-0.14.0": {
-    "attr": "libcbor",
-    "license": [
-     "MIT"
-    ]
-   },
-   "/nix/store/c954451nk8b0h3kp3mnxwsxl6mkgr7g9-attr-2.6.0": {
-    "attr": "attr",
-    "license": [
-     "GPL-2.0-or-later"
-    ]
-   },
-   "/nix/store/cajxy08kdvap0rhqnq4ddlwkf7s2q3lj-less-710": {
-    "attr": "less",
-    "license": [
-     "GPL-3.0-or-later"
-    ]
-   },
-   "/nix/store/dy455a2qncqiv0gajv7n7fcz3s9bz4wl-libfido2-1.17.0": {
-    "attr": "libfido2",
-    "license": [
-     "BSD-2-Clause"
-    ]
-   },
-   "/nix/store/fb5r26rvys1z7pxzm12ifkavaq3zz12h-zlib-ng-2.3.3": {
-    "attr": "zlib-ng",
-    "license": [
-     "Zlib"
-    ]
-   },
-   "/nix/store/fnf24f2z4n30ixsjv6vyhikylj7czx0m-openssl-3.5.9": {
-    "attr": "openssl",
-    "license": [
-     "Apache-2.0"
-    ]
-   },
-   "/nix/store/fqfy1lllxaw0ank5m74i0a8n3vshalmc-util-linux-minimal-2.42.4-login": {
-    "attr": null,
-    "license": null
-   },
-   "/nix/store/gp2pwr1z9skh72i3xih4gc71437n09ch-libpsl-0.23.3": {
-    "attr": "libpsl",
-    "license": [
-     "MIT"
-    ]
-   },
-   "/nix/store/ihlpbh84xzxxrqrjbs5j9smzyif5jh22-db-4.8.30": {
-    "attr": "db48",
-    "license": [
-     "Sleepycat"
-    ]
-   },
-   "/nix/store/j21c6l74ch4fdzpl25lsywm0wy95s9gr-nss-cacert-3.131.1": {
-    "attr": "cacert",
-    "license": [
-     "MPL-2.0"
-    ]
-   },
-   "/nix/store/jvxrfyxq5m1l735yv3a9ppw1i51i4dkm-nghttp3-1.18.0": {
-    "attr": "nghttp3",
-    "license": [
-     "MIT"
-    ]
-   },
-   "/nix/store/jw0lpdmxdr8ixp4a0hmjpvdg4r6y7p35-coreutils-9.12": {
-    "attr": "coreutils",
-    "license": [
-     "GPL-3.0-or-later"
-    ]
-   },
-   "/nix/store/knba38mdn5za7d82z8n876bylrvn7h3c-brotli-1.2.1-lib": {
-    "attr": "brotli",
-    "license": [
-     "MIT"
-    ]
-   },
-   "/nix/store/lq3vw8dbnfxql6crlx2jfinppdpgz9j6-git-minimal-2.56.0": {
-    "attr": "gitMinimal",
-    "license": [
-     "GPL-2.0-only"
-    ]
-   },
-   "/nix/store/mkg0hfsr2x8xxihhn2g4gvh5b3jz94mi-popt-1.19": {
-    "attr": "popt",
-    "license": [
-     "MIT"
-    ]
-   },
-   "/nix/store/mwvdk8p61q613irrb9yp33arz8cvrlzn-rsync-3.5.0": {
-    "attr": "rsync",
-    "license": [
-     "GPL-3.0-or-later"
-    ]
-   },
-   "/nix/store/n8ix1n8kfs8yil2zq7bzm2jxz2v77151-keyutils-1.6.3-lib": {
-    "attr": "keyutils",
-    "license": [
-     "GPL-2.0-or-later"
-    ]
-   },
-   "/nix/store/p03fiza66glycn84xg4vma16sh0wsdrm-libssh2-1.11.1": {
-    "attr": "libssh2",
-    "license": [
-     "BSD-3-Clause"
-    ]
-   },
-   "/nix/store/q2r36g9izvvpw8gwqkja3yvkfhy7k8p2-acl-2.4.0": {
-    "attr": "acl",
-    "license": [
-     "GPL-2.0-or-later"
-    ]
-   },
-   "/nix/store/qdfg7f6l6d61jsywqzx21zn6kvpn5pbi-pcre2-10.49": {
-    "attr": "pcre2",
-    "license": [
-     "BSD-3-Clause"
-    ]
-   },
-   "/nix/store/r06vg0n5y9n0k65v3bf95jsrmjcp6iga-krb5-1.22.2-lib": {
-    "attr": "krb5",
-    "license": [
-     "MIT"
-    ]
-   },
-   "/nix/store/rmyaaa0jky4184n36cxfxyb61sdyn8nl-libunistring-1.4.2": {
-    "attr": "libunistring",
-    "license": [
-     "LGPL-3.0-or-later"
-    ]
-   },
-   "/nix/store/sp2y53mjk9fifz049rakcb53vrdxgvvb-ncurses-6.6": {
-    "attr": "ncurses",
-    "license": [
-     "MIT"
-    ]
-   },
-   "/nix/store/v9dh0sjhhkcifyl9d01kdh0w4z4a6z8n-pcsclite-2.5.2-lib": {
-    "attr": "pcsclite",
-    "license": [
-     "BSD-3-Clause"
-    ]
-   },
-   "/nix/store/vflrq602cnrgync3q2jcz5cg8hfvjcs5-libxcrypt-4.5.2": {
-    "attr": "libxcrypt",
-    "license": [
-     "LGPL-2.1-or-later"
-    ]
-   },
-   "/nix/store/w79cl5jdx1hggkmy4miwhb1j9w1pb7qg-gcc-16.2.0-lib": {
-    "attr": "stdenv.cc.cc",
-    "license": [
-     "GPL-3.0-or-later"
-    ]
-   },
-   "/nix/store/wh7c7v45wkn7r75n4m6hp3nq0dqkc3w0-expat-2.9.0": {
-    "attr": "expat",
-    "license": [
-     "MIT"
-    ]
-   },
-   "/nix/store/wlvrr34v3blb3gcfrw856007290qk69v-curl-8.23.0": {
-    "attr": "curl",
-    "license": [
-     "curl"
-    ]
-   },
-   "/nix/store/wnz942zz2zx7xgj6lx7hmzfx480m5d88-libedit-20260508-3.1": {
-    "attr": "libedit",
-    "license": [
-     "BSD-3-Clause"
-    ]
-   },
-   "/nix/store/xgs0r5n1g5g6hsaiyvrnn65za4gvjmjr-zlib-1.3.2": {
-    "attr": "zlib",
-    "license": [
-     "Zlib"
-    ]
-   },
-   "/nix/store/xl3n26zm1kv1zhj3mma2x929f4sx3dlh-bash-5.3p20": {
-    "attr": "bashNonInteractive",
-    "license": [
-     "GPL-3.0-or-later"
-    ]
-   },
-   "/nix/store/y4n1vvggynq0h7ki6slb39mp1q65l24i-xxhash-0.8.3": {
-    "attr": "xxhash",
-    "license": [
-     "BSD-2-Clause",
-     "GPL-2.0-or-later"
-    ]
-   },
-   "/nix/store/z4j8flcrz8asydcsqx63jmsqj6m9652h-linux-pam-1.7.2": {
-    "attr": "linux-pam",
-    "license": [
-     "BSD-3-Clause"
-    ]
-   },
-   "/nix/store/zg095hlh9d8lnvignhjyqg5xk15n4d15-lz4-1.10.0-lib": {
+   "/nix/store/plwr3al92mcq2gj0ki25hdxbbdy367pd-lz4-1.10.0-lib": {
     "attr": "lz4",
     "license": [
      "BSD-2-Clause",
      "GPL-2.0-or-later"
     ]
    },
-   "/nix/store/zh4wmlrq51lsfyqwmfjsi95zckq2ijxk-libidn2-2.3.8": {
+   "/nix/store/rs2aiaq50jsh663pqijcxiipkh10cj1z-nghttp3-1.19.0": {
+    "attr": "nghttp3",
+    "license": [
+     "MIT"
+    ]
+   },
+   "/nix/store/s1hd4b9h1cxfbv4zakvjkir4xv45gxa2-xxhash-0.8.4": {
+    "attr": "xxhash",
+    "license": [
+     "BSD-2-Clause",
+     "GPL-2.0-or-later"
+    ]
+   },
+   "/nix/store/sk3qm046hqqliagrn2kc5zyikrjg2fnm-bash-5.3p20": {
+    "attr": "bashNonInteractive",
+    "license": [
+     "GPL-3.0-or-later"
+    ]
+   },
+   "/nix/store/slm8pf427mw8j69m7lr0jisvrvin0qfm-zstd-1.5.7": {
+    "attr": "zstd.bin",
+    "license": [
+     "BSD-3-Clause"
+    ]
+   },
+   "/nix/store/svcmxhx05m2y69pnhg6cjaqrfrdpk3r5-nghttp2-1.70.0-lib": {
+    "attr": "nghttp2",
+    "license": [
+     "MIT"
+    ]
+   },
+   "/nix/store/sxlxhkzkb61a3rfyyzl6pj5xngq05g8c-xgcc-16.2.0-libgcc": {
+    "attr": null,
+    "license": null
+   },
+   "/nix/store/syczbi87rk78b7gyyzaza1dlxvvkjxfw-libunistring-1.4.2": {
+    "attr": "libunistring",
+    "license": [
+     "LGPL-3.0-or-later"
+    ]
+   },
+   "/nix/store/v1lijk0crhbwxi5i1d72lmgnf8pgb0ry-libidn2-2.3.8": {
     "attr": "libidn2",
     "license": [
      "LGPL-3.0-or-later",
      "GPL-2.0-or-later",
      "GPL-3.0-or-later"
+    ]
+   },
+   "/nix/store/x61952arzqh7p217kbiqh0rb8lzfa6h5-openssh-10.6p2": {
+    "attr": "openssh",
+    "license": [
+     "BSD-2-Clause"
+    ]
+   },
+   "/nix/store/xpxi8qwvkbpr7j4da1lpzh06qav46hdh-attr-2.6.0": {
+    "attr": "attr",
+    "license": [
+     "GPL-2.0-or-later"
+    ]
+   },
+   "/nix/store/yrbri4x3gr62qi41p5dkk9jd78nr3gyn-gcc-16.2.0-lib": {
+    "attr": "stdenv.cc.cc",
+    "license": [
+     "GPL-3.0-or-later"
+    ]
+   },
+   "/nix/store/z7va73xqfv4fhxwf1a7wazhbz1kabdpc-db-4.8.30": {
+    "attr": "db48",
+    "license": [
+     "Sleepycat"
+    ]
+   },
+   "/nix/store/zh4p45w4vxmy8i3awqxp5pyzz6sfdri9-libpsl-0.23.3": {
+    "attr": "libpsl",
+    "license": [
+     "MIT"
     ]
    }
   }

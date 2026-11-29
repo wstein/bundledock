@@ -11,9 +11,9 @@
         "verification": "publisher-sha256"
       },
       "delta": {
-        "version": "0.22.0",
-        "url": "https://github.com/dandavison/delta/releases/download/0.22.0/delta-0.22.0-x86_64-unknown-linux-musl.tar.gz",
-        "sha256": "04bc8cde7e73e8603ce75fe6054453f316ca47263aa7d5832748ab442f5ad051",
+        "version": "0.23.0",
+        "url": "https://github.com/dandavison/delta/releases/download/0.23.0/delta-0.23.0-x86_64-unknown-linux-musl.tar.gz",
+        "sha256": "1472cad04c27ef25e986a04bdec77f8eb0c2ba3b1a8c9c0a5ac5440e2a10c17a",
         "verification": "publisher-sha256"
       },
       "difftastic": {
@@ -23,9 +23,9 @@
         "verification": "publisher-sha256"
       },
       "fastfetch": {
-        "version": "2.71.0",
-        "url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.71.0/fastfetch-linux-amd64.tar.gz",
-        "sha256": "abf5c99a3702cce8d3c7fa2cccd3ac205076ae0f2e45bced24a42a68821702d6",
+        "version": "2.72.0",
+        "url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-amd64.tar.gz",
+        "sha256": "bb18afe171c65e12fed88ee0f5e5b26031412d6b9c21d6d65d6ebee15ef8e083",
         "verification": "publisher-sha256"
       },
       "helix": {
@@ -61,9 +61,9 @@
         "verification": "publisher-sha256"
       },
       "delta": {
-        "version": "0.22.0",
-        "url": "https://github.com/dandavison/delta/releases/download/0.22.0/delta-0.22.0-aarch64-unknown-linux-gnu.tar.gz",
-        "sha256": "9f462d3ffb74d188964f2f0c408619f1d63f60425f87f3dce83bab0db1c71313",
+        "version": "0.23.0",
+        "url": "https://github.com/dandavison/delta/releases/download/0.23.0/delta-0.23.0-aarch64-unknown-linux-gnu.tar.gz",
+        "sha256": "372f3247b8a53201f254a914afebf168e56428d2bb4a2066c6cdf917c6a2ba21",
         "verification": "publisher-sha256"
       },
       "difftastic": {
@@ -73,9 +73,9 @@
         "verification": "publisher-sha256"
       },
       "fastfetch": {
-        "version": "2.71.0",
-        "url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.71.0/fastfetch-linux-aarch64.tar.gz",
-        "sha256": "458248f2b3abab9c5e0a5b9df12cdcd1a966b355ddd5f3244a5eb47d17d33412",
+        "version": "2.72.0",
+        "url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-aarch64.tar.gz",
+        "sha256": "18302635aea6e4cd91a6d82cda4da8f740c54daea37699a275dce5ccff952dd4",
         "verification": "publisher-sha256"
       },
       "helix": {
