@@ -57,9 +57,9 @@ type step struct {
 // The action pins are the ones the other workflows of this repository already use.
 const (
 	checkoutPin = "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1"
-	setupGoPin  = "actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e"
+	setupGoPin  = "actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5"
 	uploadPin   = "actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9"
-	downloadPin = "actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c"
+	downloadPin = "actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333"
 	attestPin   = "actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8"
 	dryGuard    = "steps.resolve.outputs.dry_run == 'false'"
 )
@@ -687,7 +687,7 @@ func TestReleaseWorkflowMutantsAreCaught(t *testing.T) {
 		{"cancel in progress", "concurrency", "cancel-in-progress: false", "cancel-in-progress: true"},
 		{"secret", "secrets", "GH_TOKEN: ${{ github.token }}\n          REPO: ${{ github.repository }}\n          TAG: ${{ needs.verify.outputs.tag }}\n          VERSION", "GH_TOKEN: ${{ secrets.PAT }}\n          REPO: ${{ github.repository }}\n          TAG: ${{ needs.verify.outputs.tag }}\n          VERSION"},
 		{"unpinned checkout", "pin", checkoutPin, "actions/checkout@v7"},
-		{"foreign action", "pin", setupGoPin, "actions/setup-node@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e"},
+		{"foreign action", "pin", setupGoPin, "actions/setup-node@d8cbb8045d7f43706b9177cceb36c1f91a6644d5"},
 		{"persist credentials", "persist-credentials", "persist-credentials: false", "persist-credentials: true"},
 		{"extra with key", "with", "go-version-file: .go-version", "go-version-file: .go-version\n          token: x"},
 		{"drop timeout", "timeout", "    timeout-minutes: 20\n", ""},
@@ -783,7 +783,7 @@ func TestReleaseWorkflowMutantsAreCaught(t *testing.T) {
 		{"attest only on dry run", "step-if", "      - uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8 # v4.2.2\n", "      - if: github.event_name == 'push'\n        uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8 # v4.2.2\n"},
 		{"attest continues on error", "continue-on-error", "      - uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8 # v4.2.2\n", "      - continue-on-error: true\n        uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8 # v4.2.2\n"},
 		{"attest in the build job", "attest", "      - uses: actions/upload-artifact", "      - uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8\n        with:\n          subject-path: x\n      - uses: actions/upload-artifact"},
-		{"publish checkout shallow", "publish", "          fetch-depth: 0\n          persist-credentials: false\n      - uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8.0.1\n        with:\n          pattern", "          fetch-depth: 1\n          persist-credentials: false\n      - uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8.0.1\n        with:\n          pattern"},
+		{"publish checkout shallow", "publish", "          fetch-depth: 0\n          persist-credentials: false\n      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2\n        with:\n          pattern", "          fetch-depth: 1\n          persist-credentials: false\n      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2\n        with:\n          pattern"},
 	}
 	for _, m := range mutants {
 		if !strings.Contains(raw, m.from) {
