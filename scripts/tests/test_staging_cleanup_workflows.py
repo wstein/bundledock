@@ -9,7 +9,7 @@ import unittest
 from types import SimpleNamespace
 
 ROOT = Path(__file__).resolve().parents[2]
-SETUP_GO = 'actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0'
+SETUP_GO = 'actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0'
 PRUNE = 'go run ./cmd/bdock quay prune'
 
 
