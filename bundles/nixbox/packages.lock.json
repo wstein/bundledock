@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "catalog_digest": "ca22e643f1f6174abbc4a2a942848757ae6f0fc802774fb0af5b8ecd62ca4c78",
+  "catalog_digest": "36d33f9a9da135267d3f9333355abdf6b3da9b04aabd493d5528e07f79dda060",
   "platforms": {
     "amd64": {
       "system": "x86_64-linux",
