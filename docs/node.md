@@ -37,7 +37,7 @@ The source inventory below describes the current lock; this publication retains 
 <!-- BEGIN GENERATED TOOL INVENTORY -->
 | Tool | Pinned version |
 | --- | --- |
-| node | 24.22.3 |
+| node | 24.23.0 |
 <!-- END GENERATED TOOL INVENTORY -->
 
 The official [distribution index](https://nodejs.org/dist/index.json), checked
