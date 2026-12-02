@@ -5,17 +5,17 @@
   "platforms": {
     "amd64": {
       "node": {
-        "version": "v24.22.3",
-        "url": "https://nodejs.org/dist/v24.22.3/node-v24.22.3-linux-x64.tar.gz",
-        "sha256": "061ec3e3062115705b56b51fa9cc330ab50d34b6969387d4e4b1a50c6809acc2",
+        "version": "v24.23.0",
+        "url": "https://nodejs.org/dist/v24.23.0/node-v24.23.0-linux-x64.tar.gz",
+        "sha256": "87245483164e626bcc267117435d5642609c53df37a26cc51d9545cc9956b49a",
         "verification": "publisher-sha256"
       }
     },
     "arm64": {
       "node": {
-        "version": "v24.22.3",
-        "url": "https://nodejs.org/dist/v24.22.3/node-v24.22.3-linux-arm64.tar.gz",
-        "sha256": "261af2af250dfd7e9f25cf151d1b2713a0adf8f10a9ad116c4947f68627affe8",
+        "version": "v24.23.0",
+        "url": "https://nodejs.org/dist/v24.23.0/node-v24.23.0-linux-arm64.tar.gz",
+        "sha256": "bf65da170e4379961830989f2ae8e56cc537797ff836568da955ea66a267a7fd",
         "verification": "publisher-sha256"
       }
     }
