@@ -1,5 +1,5 @@
 {
- "nixpkgs_rev": "0239e8531fa85b5e6c75eb4bac462c20a9aae230",
+ "nixpkgs_rev": "9166c1c574e359658c018c4a8a852ded7e553a18",
  "platforms": {
   "amd64": {
    "/nix/store/0xv35fl53r5j8l99wcxqy417bx98ldn1-pcre2-10.49": {
