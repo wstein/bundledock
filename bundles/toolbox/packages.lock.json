@@ -27,15 +27,15 @@
         "verification": "publisher-sha256"
       },
       "age": {
-        "version": "v1.3.2",
-        "url": "https://github.com/FiloSottile/age/releases/download/v1.3.2/age-v1.3.2-linux-amd64.tar.gz",
-        "sha256": "cbe24006683f8eb669266162894b9a522a1af52f2665fbc63a4bb032ed26ac10",
+        "version": "v1.4.0",
+        "url": "https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-linux-amd64.tar.gz",
+        "sha256": "63d2f666efd5456eff86c956449ecb322f2b6eb6c5a5af4714ebb318650867cd",
         "verification": "publisher-sha256"
       },
       "bat": {
-        "version": "v0.26.1",
-        "url": "https://github.com/sharkdp/bat/releases/download/v0.26.1/bat-v0.26.1-x86_64-unknown-linux-musl.tar.gz",
-        "sha256": "0dcd8ac79732c0d5b136f11f4ee00e581440e16a44eab5b3105b611bbf2cf191",
+        "version": "v0.27.0",
+        "url": "https://github.com/sharkdp/bat/releases/download/v0.27.0/bat-v0.27.0-x86_64-unknown-linux-musl.tar.gz",
+        "sha256": "350b244087c555d316f82c3c2ee45e3273b4dac2530890be892452eb8aa3d22c",
         "verification": "publisher-sha256"
       },
       "bottom": {
@@ -51,9 +51,9 @@
         "verification": "publisher-sha256"
       },
       "cosign": {
-        "version": "v3.1.5",
-        "url": "https://github.com/sigstore/cosign/releases/download/v3.1.5/cosign-linux-amd64",
-        "sha256": "912502def4baf810eaf36b210a4f51e1da214f9f6d664e2a9a2154cfc67ee0d6",
+        "version": "v3.1.6",
+        "url": "https://github.com/sigstore/cosign/releases/download/v3.1.6/cosign-linux-amd64",
+        "sha256": "318a99ade4156a0c4113aa983b46c0a0830fa7896a096c63121ee47b610a94c6",
         "verification": "publisher-sha256"
       },
       "cscribe": {
@@ -93,9 +93,9 @@
         "verification": "publisher-sha256"
       },
       "gh": {
-        "version": "v2.105.0",
-        "url": "https://github.com/cli/cli/releases/download/v2.105.0/gh_2.105.0_linux_amd64.tar.gz",
-        "sha256": "79e7ab5db738c48777b696e374f8b428f0647debfb424f44d2f426370407fe2f",
+        "version": "v2.107.0",
+        "url": "https://github.com/cli/cli/releases/download/v2.107.0/gh_2.107.0_linux_amd64.tar.gz",
+        "sha256": "3ff57ee1d323cf8ccb836f8fa4e59b9490aec0ebf596478e90f2ddd796bbb270",
         "verification": "publisher-sha256"
       },
       "gh-stack": {
@@ -123,9 +123,9 @@
         "verification": "publisher-sha256"
       },
       "hadolint": {
-        "version": "v2.15.1",
-        "url": "https://github.com/hadolint/hadolint/releases/download/v2.15.1/hadolint-linux-x86_64",
-        "sha256": "c7187db94eeeeca956519a6af171adc31453941a1e777961f6e680f697c8c507",
+        "version": "v2.16.1",
+        "url": "https://github.com/hadolint/hadolint/releases/download/v2.16.1/hadolint-linux-x86_64",
+        "sha256": "a61d39d96e6567f80066a978f37374116392ebae7024f1e09130eb1c96402244",
         "verification": "publisher-sha256"
       },
       "herdr": {
@@ -135,9 +135,9 @@
         "verification": "publisher-sha256"
       },
       "hugo": {
-        "version": "v0.170.1",
-        "url": "https://github.com/gohugoio/hugo/releases/download/v0.170.1/hugo_0.170.1_linux-amd64.tar.gz",
-        "sha256": "841a5462853aefc9942e4de1e8a5d75584b6a5181941e6ad3f1d745190e03cd8",
+        "version": "v0.172.1",
+        "url": "https://github.com/gohugoio/hugo/releases/download/v0.172.1/hugo_0.172.1_linux-amd64.tar.gz",
+        "sha256": "13d36715c8ec7a9996fa7a7e37cc16e21d7199f044aabb4a8a3cc139d860f37f",
         "verification": "publisher-sha256"
       },
       "hyperfine": {
@@ -147,9 +147,9 @@
         "verification": "publisher-sha256"
       },
       "jj": {
-        "version": "v0.47.1",
-        "url": "https://github.com/jj-vcs/jj/releases/download/v0.47.1/jj-v0.47.1-x86_64-unknown-linux-musl.tar.gz",
-        "sha256": "d4b657f622ee50929c8916466dfa3d6a6c17a0a32b50e7b2c793707ec9ebcad7",
+        "version": "v0.48.0",
+        "url": "https://github.com/jj-vcs/jj/releases/download/v0.48.0/jj-v0.48.0-x86_64-unknown-linux-musl.tar.gz",
+        "sha256": "8b9f6a597d9c06a6e12cc4462438ce0b19c8bf493344423f8d66a099601ffd2e",
         "verification": "publisher-sha256"
       },
       "jq": {
@@ -159,9 +159,9 @@
         "verification": "publisher-sha256"
       },
       "jsonschema-cli": {
-        "version": "cli-v0.58.5",
-        "url": "https://github.com/Stranger6667/jsonschema/releases/download/cli-v0.58.5/jsonschema-cli-x86_64-unknown-linux-musl.tar.gz",
-        "sha256": "eae8798e2ad93e9ac0420cf111798696ca4ea554257ae5ac073a13ac9dc6a7a7",
+        "version": "cli-v0.65.0",
+        "url": "https://github.com/Stranger6667/jsonschema/releases/download/cli-v0.65.0/jsonschema-cli-x86_64-unknown-linux-musl.tar.gz",
+        "sha256": "f3be57b017c6adfa8e3f0eb8fdfd59a1aaaf4cd12f00bca82853b41a67a934bf",
         "verification": "publisher-sha256"
       },
       "just": {
@@ -171,9 +171,9 @@
         "verification": "publisher-sha256"
       },
       "lazygit": {
-        "version": "v0.66.3",
-        "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.66.3/lazygit_0.66.3_linux_x86_64.tar.gz",
-        "sha256": "0a23f429a95f0d09db298b3c291536d818de066aa5a85c255806f0490ff6656b",
+        "version": "v0.67.0",
+        "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_linux_x86_64.tar.gz",
+        "sha256": "0347b058ceccd067f412e6db1a40217a4161fca53663183ffe34d0ac429a3f87",
         "verification": "publisher-sha256"
       },
       "lsd": {
@@ -189,9 +189,9 @@
         "verification": "publisher-sha256"
       },
       "mise": {
-        "version": "v2026.11.14",
-        "url": "https://github.com/jdx/mise/releases/download/v2026.11.14/mise-v2026.11.14-linux-x64-musl",
-        "sha256": "3b2dbc7011bfd96c4b1160db2bca9f0937f226cc61ae5beddfd1fec536e81b2a",
+        "version": "v2026.12.7",
+        "url": "https://github.com/jdx/mise/releases/download/v2026.12.7/mise-v2026.12.7-linux-x64-musl",
+        "sha256": "9a48b315dcb6661459462c0e484c4f078ae6fb57262881f6b112b60422b05957",
         "verification": "publisher-sha256"
       },
       "misspell": {
@@ -213,9 +213,9 @@
         "verification": "publisher-sha256"
       },
       "opentofu": {
-        "version": "v1.13.10",
-        "url": "https://github.com/opentofu/opentofu/releases/download/v1.13.10/tofu_1.13.10_linux_amd64.tar.gz",
-        "sha256": "f606b6117ee03177374806d56d580bde7b512aff69f86d2b9f3148dced4ca375",
+        "version": "v1.13.11",
+        "url": "https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_linux_amd64.tar.gz",
+        "sha256": "a1a6709a90d0e83a8ad8108df9a1aeec7e9d33127670e5a4ccbe244125a79e44",
         "verification": "publisher-sha256"
       },
       "pinact": {
@@ -225,9 +225,9 @@
         "verification": "publisher-sha256"
       },
       "regctl": {
-        "version": "v0.11.7",
-        "url": "https://github.com/regclient/regclient/releases/download/v0.11.7/regctl-linux-amd64",
-        "sha256": "3737fbbdd791e04e7a831640b681f3397a376498e80e2ad9b1b2d27296f239bc",
+        "version": "v0.12.0",
+        "url": "https://github.com/regclient/regclient/releases/download/v0.12.0/regctl-linux-amd64",
+        "sha256": "5d29de7d03b04b50e03d7504bf57430d0d0cb434ffa126989b09960f1b0180e4",
         "verification": "publisher-sha256"
       },
       "rg": {
@@ -237,9 +237,9 @@
         "verification": "publisher-sha256"
       },
       "ruff": {
-        "version": "0.17.6",
-        "url": "https://github.com/astral-sh/ruff/releases/download/0.17.6/ruff-x86_64-unknown-linux-musl.tar.gz",
-        "sha256": "3c8d5a4264558df8b1587ce32409b658069b6a1ef5bfe4d279431eb1db62a183",
+        "version": "0.17.7",
+        "url": "https://github.com/astral-sh/ruff/releases/download/0.17.7/ruff-x86_64-unknown-linux-musl.tar.gz",
+        "sha256": "f1be1196d663ca7cb4809fdb9fa1739987e6b4bde5a34b3b699d489199cdc212",
         "verification": "publisher-sha256"
       },
       "scc": {
@@ -249,15 +249,15 @@
         "verification": "publisher-sha256"
       },
       "shellcheck": {
-        "version": "v0.11.0",
-        "url": "https://github.com/koalaman/shellcheck/releases/download/v0.11.0/shellcheck-v0.11.0.linux.x86_64.tar.xz",
-        "sha256": "8c3be12b05d5c177a04c29e3c78ce89ac86f1595681cab149b65b97c4e227198",
+        "version": "v0.12.0",
+        "url": "https://github.com/koalaman/shellcheck/releases/download/v0.12.0/shellcheck-v0.12.0.linux.x86_64.tar.xz",
+        "sha256": "28827970d4166f58329182a0593f506ea54b40e34f18414ff43392baff9dc754",
         "verification": "publisher-sha256"
       },
       "shfmt": {
-        "version": "v3.14.1",
-        "url": "https://github.com/mvdan/sh/releases/download/v3.14.1/shfmt_v3.14.1_linux_amd64",
-        "sha256": "76e77641faa025814b77f153b29796b8e6fa2fca03e0c76a691608b86c7ea7bf",
+        "version": "v3.15.0",
+        "url": "https://github.com/mvdan/sh/releases/download/v3.15.0/shfmt_v3.15.0_linux_amd64",
+        "sha256": "f2492d84c0608cccadabf7b1f94f0b669352f17c5d19ecac5f1418b6835f5e41",
         "verification": "publisher-sha256"
       },
       "smill": {
@@ -273,17 +273,17 @@
         "verification": "publisher-sha256"
       },
       "sqlite3": {
-        "version": "3.54.1",
-        "url": "https://www.sqlite.org/2026/sqlite-amalgamation-3540100.zip",
-        "sha256": "0a9c8e34352dad46006aa82836d5383bff9dc6bc9ce5a60553c05aa30e6ad1f9",
-        "sha3_256": "92281c86e2957f9b9305890f9ac04204caa7b677cc868dc326d942689df28e30",
+        "version": "3.55.0",
+        "url": "https://www.sqlite.org/2026/sqlite-amalgamation-3550000.zip",
+        "sha256": "c3408626159420e3096ff78825648787eb92e3e1250ecbae1ea096cfeb1fd782",
+        "sha3_256": "d1ae05ff834bde94ce8d795034d3727ea12fae09711b96703539ba580b824214",
         "verification": "publisher-sha3-256",
         "toolchain": "zig-cc"
       },
       "starship": {
-        "version": "v1.27.0",
-        "url": "https://github.com/starship/starship/releases/download/v1.27.0/starship-x86_64-unknown-linux-musl.tar.gz",
-        "sha256": "10c8eb4cb3b761d9bf59ea828444c2dab36c900b7d69a69e08814b286969df89",
+        "version": "v1.28.0",
+        "url": "https://github.com/starship/starship/releases/download/v1.28.0/starship-x86_64-unknown-linux-musl.tar.gz",
+        "sha256": "fbb1a6b10f148b0cc7a174601430d0f29b80df2a115f2ab2cfc3b1c744df0e04",
         "verification": "publisher-sha256"
       },
       "stw": {
@@ -299,15 +299,15 @@
         "verification": "publisher-sha256"
       },
       "tmux": {
-        "version": "v3.8",
-        "url": "https://github.com/tmux/tmux-builds/releases/download/v3.8/tmux-3.8-linux-x86_64.tar.gz",
-        "sha256": "147849ff18b62a8aa3d5d8f75dd07c3f9fdfad529f932236afdec838fc1d15e1",
+        "version": "v3.8a",
+        "url": "https://github.com/tmux/tmux-builds/releases/download/v3.8a/tmux-3.8a-linux-x86_64.tar.gz",
+        "sha256": "246a351ab97115f5ed73b76e34cf483e7fdfbee36ba0b1d2ccac6b3210b59c20",
         "verification": "publisher-sha256"
       },
       "trivy": {
-        "version": "v0.76.2",
-        "url": "https://github.com/aquasecurity/trivy/releases/download/v0.76.2/trivy_0.76.2_Linux-64bit.tar.gz",
-        "sha256": "bc0fc726e017b8927a62b2d3531d7a84ee01769daf5c99ed866dced54089fdbf",
+        "version": "v0.77.0",
+        "url": "https://github.com/aquasecurity/trivy/releases/download/v0.77.0/trivy_0.77.0_Linux-64bit.tar.gz",
+        "sha256": "c9504e6ff8184b91e8e7266c84ad8538f76347f1e5488e07cb083855883cd9a6",
         "verification": "publisher-sha256"
       },
       "trufflehog": {
@@ -317,9 +317,9 @@
         "verification": "publisher-sha256"
       },
       "typos": {
-        "version": "v1.52.2",
-        "url": "https://github.com/crate-ci/typos/releases/download/v1.52.2/typos-v1.52.2-x86_64-unknown-linux-musl.tar.gz",
-        "sha256": "3b13d1291281d39d01822e54035636487a7a0f228e70097899b1e33aeb0e7e93",
+        "version": "v1.53.0",
+        "url": "https://github.com/crate-ci/typos/releases/download/v1.53.0/typos-v1.53.0-x86_64-unknown-linux-musl.tar.gz",
+        "sha256": "e9f7ad767336661a22b4977e929bdb8fef3d3d1ddb630e0cace651058e762681",
         "verification": "publisher-sha256"
       },
       "typst": {
@@ -329,15 +329,15 @@
         "verification": "publisher-sha256"
       },
       "uv": {
-        "version": "0.13.10",
-        "url": "https://github.com/astral-sh/uv/releases/download/0.13.10/uv-x86_64-unknown-linux-musl.tar.gz",
-        "sha256": "5597970380083a340b7983af05a84824b4db1c62b7059c796935b7fd6dc95fd2",
+        "version": "0.13.15",
+        "url": "https://github.com/astral-sh/uv/releases/download/0.13.15/uv-x86_64-unknown-linux-musl.tar.gz",
+        "sha256": "9312d81a64fc84137f4dadcd7159dbe5d646abb5d1d409a7f3c5a3ba2f6eed3b",
         "verification": "publisher-sha256"
       },
       "watchexec": {
-        "version": "v2.8.0",
-        "url": "https://github.com/watchexec/watchexec/releases/download/v2.8.0/watchexec-2.8.0-x86_64-unknown-linux-musl.tar.xz",
-        "sha256": "35ea667cbe4bc96c23ba2a1f46c94c46bc385b67165e3bf621c0e7e4959aa99b",
+        "version": "v2.9.1",
+        "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-musl.tar.xz",
+        "sha256": "6f453d071770f175eae3114a43003b7d339831a72c14cfc35c05a149f07655c3",
         "verification": "publisher-sha256"
       },
       "whr": {
@@ -359,9 +359,9 @@
         "verification": "publisher-sha256"
       },
       "zoxide": {
-        "version": "v0.10.0",
-        "url": "https://github.com/ajeetdsouza/zoxide/releases/download/v0.10.0/zoxide-0.10.0-x86_64-unknown-linux-musl.tar.gz",
-        "sha256": "2d93385b99f3e82cf2701609a1bffcad863fbeb75aa3fe7eb6be4d29be68b1ae",
+        "version": "v0.11.0",
+        "url": "https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-x86_64-unknown-linux-musl.tar.gz",
+        "sha256": "566b8401ac2bf1bb8e3c7f823fc7061624b86ad330862ba99bcebd478dce19b0",
         "verification": "publisher-sha256"
       }
     },
@@ -373,15 +373,15 @@
         "verification": "publisher-sha256"
       },
       "age": {
-        "version": "v1.3.2",
-        "url": "https://github.com/FiloSottile/age/releases/download/v1.3.2/age-v1.3.2-linux-arm64.tar.gz",
-        "sha256": "6b8dc4333c53a5a57c9e5834e3a48f92605d7154014cd07269ff3327db5d37f4",
+        "version": "v1.4.0",
+        "url": "https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-linux-arm64.tar.gz",
+        "sha256": "2d6f8a8c3eb30f365103993601a71fce71e57eeccf6a4c43c42192f899eab436",
         "verification": "publisher-sha256"
       },
       "bat": {
-        "version": "v0.26.1",
-        "url": "https://github.com/sharkdp/bat/releases/download/v0.26.1/bat-v0.26.1-aarch64-unknown-linux-musl.tar.gz",
-        "sha256": "6369242c584065f195fb20cb36fbd7cb63ae690605bbe89868a7596b596c2c23",
+        "version": "v0.27.0",
+        "url": "https://github.com/sharkdp/bat/releases/download/v0.27.0/bat-v0.27.0-aarch64-unknown-linux-musl.tar.gz",
+        "sha256": "4a071fc6bcf3cd6eca70981b172cf0f0e25ba8caa286daddaf4303576172f9bd",
         "verification": "publisher-sha256"
       },
       "bottom": {
@@ -397,9 +397,9 @@
         "verification": "publisher-sha256"
       },
       "cosign": {
-        "version": "v3.1.5",
-        "url": "https://github.com/sigstore/cosign/releases/download/v3.1.5/cosign-linux-arm64",
-        "sha256": "516893301e9ec0f2594edfcf8f943ec3b3ba96f3aad2b507eff2b71e644e5fca",
+        "version": "v3.1.6",
+        "url": "https://github.com/sigstore/cosign/releases/download/v3.1.6/cosign-linux-arm64",
+        "sha256": "bbb2ebc765f483cf9fac42da8763dddc2b55b350ee12ea0c44a520a6d6d52334",
         "verification": "publisher-sha256"
       },
       "cscribe": {
@@ -439,9 +439,9 @@
         "verification": "publisher-sha256"
       },
       "gh": {
-        "version": "v2.105.0",
-        "url": "https://github.com/cli/cli/releases/download/v2.105.0/gh_2.105.0_linux_arm64.tar.gz",
-        "sha256": "b1278c75107423d818f1937fd92cafc9e5e9b606631568f68d7fb816f5885a02",
+        "version": "v2.107.0",
+        "url": "https://github.com/cli/cli/releases/download/v2.107.0/gh_2.107.0_linux_arm64.tar.gz",
+        "sha256": "2aa49071b5cc4665ae6f3af7d513f874fa9a648daf0aa4107f0630444ffbca1f",
         "verification": "publisher-sha256"
       },
       "gh-stack": {
@@ -469,9 +469,9 @@
         "verification": "publisher-sha256"
       },
       "hadolint": {
-        "version": "v2.15.1",
-        "url": "https://github.com/hadolint/hadolint/releases/download/v2.15.1/hadolint-linux-arm64",
-        "sha256": "f6198ef8090f404dbb771abfee086eb8c48ac177f30da7fd3510aca35b344b5d",
+        "version": "v2.16.1",
+        "url": "https://github.com/hadolint/hadolint/releases/download/v2.16.1/hadolint-linux-arm64",
+        "sha256": "1456de767eff1cdd566a4a2f73d600f98d9f7af7e010212de98b40a02e02802e",
         "verification": "publisher-sha256"
       },
       "herdr": {
@@ -481,9 +481,9 @@
         "verification": "publisher-sha256"
       },
       "hugo": {
-        "version": "v0.170.1",
-        "url": "https://github.com/gohugoio/hugo/releases/download/v0.170.1/hugo_0.170.1_linux-arm64.tar.gz",
-        "sha256": "6f57f13bc47c000c0d36c7f5a446d6c06f7956d8e102cc2a13735e0c0225b2d2",
+        "version": "v0.172.1",
+        "url": "https://github.com/gohugoio/hugo/releases/download/v0.172.1/hugo_0.172.1_linux-arm64.tar.gz",
+        "sha256": "ac7b3ee7428ac10ad8361d1b4799885808c407e0090fb315fd01023bfe20ad29",
         "verification": "publisher-sha256"
       },
       "hyperfine": {
@@ -493,9 +493,9 @@
         "verification": "publisher-sha256"
       },
       "jj": {
-        "version": "v0.47.1",
-        "url": "https://github.com/jj-vcs/jj/releases/download/v0.47.1/jj-v0.47.1-aarch64-unknown-linux-musl.tar.gz",
-        "sha256": "0f300e1576de8dabe0a9dedf0b87ae44f8accea5cf54d9a342a51061c1fb1bcd",
+        "version": "v0.48.0",
+        "url": "https://github.com/jj-vcs/jj/releases/download/v0.48.0/jj-v0.48.0-aarch64-unknown-linux-musl.tar.gz",
+        "sha256": "70e76772b37f5ef6bab8f896958b9bff9c9ace880b7219f7ca22a31887603dd9",
         "verification": "publisher-sha256"
       },
       "jq": {
@@ -505,9 +505,9 @@
         "verification": "publisher-sha256"
       },
       "jsonschema-cli": {
-        "version": "cli-v0.58.5",
-        "url": "https://github.com/Stranger6667/jsonschema/releases/download/cli-v0.58.5/jsonschema-cli-aarch64-unknown-linux-musl.tar.gz",
-        "sha256": "f86b813851f61cc6ebd7edd6bdeb27e22f11f022fc49eff7f65910439ff21874",
+        "version": "cli-v0.65.0",
+        "url": "https://github.com/Stranger6667/jsonschema/releases/download/cli-v0.65.0/jsonschema-cli-aarch64-unknown-linux-musl.tar.gz",
+        "sha256": "b18bc4550ba40383de35468e5f7f7422ea58bda187220a22249e53340b0a6066",
         "verification": "publisher-sha256"
       },
       "just": {
@@ -517,9 +517,9 @@
         "verification": "publisher-sha256"
       },
       "lazygit": {
-        "version": "v0.66.3",
-        "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.66.3/lazygit_0.66.3_linux_arm64.tar.gz",
-        "sha256": "ac0b48237f3d0283813e7154ec063237e519532feb0470c0881a1793ee78fd42",
+        "version": "v0.67.0",
+        "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_linux_arm64.tar.gz",
+        "sha256": "9d526b51c288110f5bf5d799075ba877705d350ca19537d2b8d8a7c8e5c2b1db",
         "verification": "publisher-sha256"
       },
       "lsd": {
@@ -535,9 +535,9 @@
         "verification": "publisher-sha256"
       },
       "mise": {
-        "version": "v2026.11.14",
-        "url": "https://github.com/jdx/mise/releases/download/v2026.11.14/mise-v2026.11.14-linux-arm64-musl",
-        "sha256": "7a5252b6a4f30baa96486234e9f217c9f9aaef2343f32b744cd1a54fb4248268",
+        "version": "v2026.12.7",
+        "url": "https://github.com/jdx/mise/releases/download/v2026.12.7/mise-v2026.12.7-linux-arm64-musl",
+        "sha256": "19e871b92ed403906b257a2889e71ea2daf729d13a0e49303f179f3e90b2200b",
         "verification": "publisher-sha256"
       },
       "misspell": {
@@ -559,9 +559,9 @@
         "verification": "publisher-sha256"
       },
       "opentofu": {
-        "version": "v1.13.10",
-        "url": "https://github.com/opentofu/opentofu/releases/download/v1.13.10/tofu_1.13.10_linux_arm64.tar.gz",
-        "sha256": "9dcdabf93c5209feaa35a7bb6d41f4d71b0880c4c4dfaf275d612f5b6facc28a",
+        "version": "v1.13.11",
+        "url": "https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_linux_arm64.tar.gz",
+        "sha256": "f161e2190a1b1c743748bc73acb2a0d9f139e01334d10fbf5213ced0cf7484aa",
         "verification": "publisher-sha256"
       },
       "pinact": {
@@ -571,9 +571,9 @@
         "verification": "publisher-sha256"
       },
       "regctl": {
-        "version": "v0.11.7",
-        "url": "https://github.com/regclient/regclient/releases/download/v0.11.7/regctl-linux-arm64",
-        "sha256": "9f349bab5c407ac04f3dabf99c7c7a6b0f9e9723c23f2775380e804d02c6dbb9",
+        "version": "v0.12.0",
+        "url": "https://github.com/regclient/regclient/releases/download/v0.12.0/regctl-linux-arm64",
+        "sha256": "e9fff169d2e659241f04d385306d1c2bf057d2e0de607367c9f7506c9787014d",
         "verification": "publisher-sha256"
       },
       "rg": {
@@ -583,9 +583,9 @@
         "verification": "publisher-sha256"
       },
       "ruff": {
-        "version": "0.17.6",
-        "url": "https://github.com/astral-sh/ruff/releases/download/0.17.6/ruff-aarch64-unknown-linux-musl.tar.gz",
-        "sha256": "dc96feed20df78c9498106cd2483e710a4db8b00b13a75954b2a37bc9f61e65c",
+        "version": "0.17.7",
+        "url": "https://github.com/astral-sh/ruff/releases/download/0.17.7/ruff-aarch64-unknown-linux-musl.tar.gz",
+        "sha256": "884bfa9e9b31a667ae92354a9ed8726db026202dd7e4acc8796c705c288793e9",
         "verification": "publisher-sha256"
       },
       "scc": {
@@ -595,15 +595,15 @@
         "verification": "publisher-sha256"
       },
       "shellcheck": {
-        "version": "v0.11.0",
-        "url": "https://github.com/koalaman/shellcheck/releases/download/v0.11.0/shellcheck-v0.11.0.linux.aarch64.tar.xz",
-        "sha256": "12b331c1d2db6b9eb13cfca64306b1b157a86eb69db83023e261eaa7e7c14588",
+        "version": "v0.12.0",
+        "url": "https://github.com/koalaman/shellcheck/releases/download/v0.12.0/shellcheck-v0.12.0.linux.aarch64.tar.xz",
+        "sha256": "ce1d8583a588c1065afc6808ee2d80746d463228323281e625300b3c5df35491",
         "verification": "publisher-sha256"
       },
       "shfmt": {
-        "version": "v3.14.1",
-        "url": "https://github.com/mvdan/sh/releases/download/v3.14.1/shfmt_v3.14.1_linux_arm64",
-        "sha256": "5f2db09dae91fca848f7adbdd014632e921a383863a2ad7e0450ad3aba0c6489",
+        "version": "v3.15.0",
+        "url": "https://github.com/mvdan/sh/releases/download/v3.15.0/shfmt_v3.15.0_linux_arm64",
+        "sha256": "80d76b688845a088c186a33842ab92678de473535e8c4a52a8777d0c69bd435a",
         "verification": "publisher-sha256"
       },
       "smill": {
@@ -619,17 +619,17 @@
         "verification": "publisher-sha256"
       },
       "sqlite3": {
-        "version": "3.54.1",
-        "url": "https://www.sqlite.org/2026/sqlite-amalgamation-3540100.zip",
-        "sha256": "0a9c8e34352dad46006aa82836d5383bff9dc6bc9ce5a60553c05aa30e6ad1f9",
-        "sha3_256": "92281c86e2957f9b9305890f9ac04204caa7b677cc868dc326d942689df28e30",
+        "version": "3.55.0",
+        "url": "https://www.sqlite.org/2026/sqlite-amalgamation-3550000.zip",
+        "sha256": "c3408626159420e3096ff78825648787eb92e3e1250ecbae1ea096cfeb1fd782",
+        "sha3_256": "d1ae05ff834bde94ce8d795034d3727ea12fae09711b96703539ba580b824214",
         "verification": "publisher-sha3-256",
         "toolchain": "zig-cc"
       },
       "starship": {
-        "version": "v1.27.0",
-        "url": "https://github.com/starship/starship/releases/download/v1.27.0/starship-aarch64-unknown-linux-musl.tar.gz",
-        "sha256": "341f5cbf24699fa0b27ec88965ad25f862ea09e15d35a543fd6ffdff1d2aa00d",
+        "version": "v1.28.0",
+        "url": "https://github.com/starship/starship/releases/download/v1.28.0/starship-aarch64-unknown-linux-musl.tar.gz",
+        "sha256": "d29296faadd11db877086492dca0a3e8bb042ddaf9c3501323102a35ea20a499",
         "verification": "publisher-sha256"
       },
       "stw": {
@@ -645,15 +645,15 @@
         "verification": "publisher-sha256"
       },
       "tmux": {
-        "version": "v3.8",
-        "url": "https://github.com/tmux/tmux-builds/releases/download/v3.8/tmux-3.8-linux-arm64.tar.gz",
-        "sha256": "f399311b1159705e69839eaf4f6f68c8b8540dc3a8538b87c30dedb9c3c7fc23",
+        "version": "v3.8a",
+        "url": "https://github.com/tmux/tmux-builds/releases/download/v3.8a/tmux-3.8a-linux-arm64.tar.gz",
+        "sha256": "8ded7724c932105d36caa6a3ba841f9dd4f31ae825c4c5e1edce8fd9a30ecca2",
         "verification": "publisher-sha256"
       },
       "trivy": {
-        "version": "v0.76.2",
-        "url": "https://github.com/aquasecurity/trivy/releases/download/v0.76.2/trivy_0.76.2_Linux-ARM64.tar.gz",
-        "sha256": "ab9d51f86e6a5fb936f605faff6b593ac51bc378fff4d3e8b9d58358b9c367c3",
+        "version": "v0.77.0",
+        "url": "https://github.com/aquasecurity/trivy/releases/download/v0.77.0/trivy_0.77.0_Linux-ARM64.tar.gz",
+        "sha256": "fd74c0251b136a68532f1cdbe38c3a52c2da1b4f11b0b81f643babfbc36ca595",
         "verification": "publisher-sha256"
       },
       "trufflehog": {
@@ -663,9 +663,9 @@
         "verification": "publisher-sha256"
       },
       "typos": {
-        "version": "v1.52.2",
-        "url": "https://github.com/crate-ci/typos/releases/download/v1.52.2/typos-v1.52.2-aarch64-unknown-linux-musl.tar.gz",
-        "sha256": "f2f54b567f5f4688f000f1bf85c585ee22cce3b55befc9418bcdd4c5adc16595",
+        "version": "v1.53.0",
+        "url": "https://github.com/crate-ci/typos/releases/download/v1.53.0/typos-v1.53.0-aarch64-unknown-linux-musl.tar.gz",
+        "sha256": "836dc050ba38f728ec8ed35ecb6d47d2959a8a6a9f22003c2dac0e08e605f7e6",
         "verification": "publisher-sha256"
       },
       "typst": {
@@ -675,15 +675,15 @@
         "verification": "publisher-sha256"
       },
       "uv": {
-        "version": "0.13.10",
-        "url": "https://github.com/astral-sh/uv/releases/download/0.13.10/uv-aarch64-unknown-linux-musl.tar.gz",
-        "sha256": "68174084fe40b6300361c5b2038066120dc62c92920c22a0f31f6fc74b066b57",
+        "version": "0.13.15",
+        "url": "https://github.com/astral-sh/uv/releases/download/0.13.15/uv-aarch64-unknown-linux-musl.tar.gz",
+        "sha256": "eab6756903bfbaf27015064efa62cf673666824af90cae099f5ba309005fd133",
         "verification": "publisher-sha256"
       },
       "watchexec": {
-        "version": "v2.8.0",
-        "url": "https://github.com/watchexec/watchexec/releases/download/v2.8.0/watchexec-2.8.0-aarch64-unknown-linux-musl.tar.xz",
-        "sha256": "3961878b21e3c1729279322f4007dd5bbf0032110fbcb5e7b983946a9ceb3bf6",
+        "version": "v2.9.1",
+        "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-musl.tar.xz",
+        "sha256": "c03f68f2e810ffb5fe775779d3fd9f984955872c72cee983b5fe4c8ab2015420",
         "verification": "publisher-sha256"
       },
       "whr": {
@@ -705,9 +705,9 @@
         "verification": "publisher-sha256"
       },
       "zoxide": {
-        "version": "v0.10.0",
-        "url": "https://github.com/ajeetdsouza/zoxide/releases/download/v0.10.0/zoxide-0.10.0-aarch64-unknown-linux-musl.tar.gz",
-        "sha256": "f1f16c5d6298d63dee467eedea1cdcd8490e43e493bea43acd416dc9033ef641",
+        "version": "v0.11.0",
+        "url": "https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-aarch64-unknown-linux-musl.tar.gz",
+        "sha256": "e45793bd38b9ef8aedfda080180a8e34a34ff09a66b0c01f4c610d7ef0ee1bf5",
         "verification": "publisher-sha256"
       }
     }
