@@ -77,7 +77,7 @@ The source inventory below describes the current lock; this publication retains 
 | ShellCheck (`shellcheck`) | 0.11.0 | [Homepage](https://www.shellcheck.net) | [Source](https://github.com/koalaman/shellcheck) |
 | shfmt (`shfmt`) | 3.14.1 | [Homepage](https://pkg.go.dev/mvdan.cc/sh/v3) | [Source](https://github.com/mvdan/sh) |
 | SOPS (`sops`) | 3.13.3 | [Homepage](https://github.com/getsops/sops) | [Source](https://github.com/getsops/sops) |
-| SourceSteward (`stw`) | 0.2.1 | [Homepage](https://github.com/wstein/sourcesteward) | [Source](https://github.com/wstein/sourcesteward) |
+| SourceSteward (`stw`) | 0.2.1 | [Homepage](https://github.com/wstein/sourcesteward-go) | [Source](https://github.com/wstein/sourcesteward-go) |
 | Spec Kit (`specify`, first-use pip launcher) | 1.1.3 | [Homepage](https://github.github.io/spec-kit/) | [Source](https://github.com/github/spec-kit) |
 | SQLite (`sqlite3`) | 3.54.1 | [Homepage](https://www.sqlite.org/) | [Source](https://www.sqlite.org/download.html) |
 | Starship (`starship`) | 1.27.0 | [Homepage](https://starship.rs) | [Source](https://github.com/starship/starship) |
@@ -502,11 +502,11 @@ remain pending separate owner authorization.
 
 ### SourceSteward release
 
-The source lock includes [wstein/sourcesteward v0.1.0](https://github.com/wstein/sourcesteward/releases/tag/v0.1.0)
+The toolbox first shipped [wstein/sourcesteward-go v0.1.0](https://github.com/wstein/sourcesteward-go/releases/tag/v0.1.0)
 (`stw>=0.1.0`), the `stw` command-line tool from the separately pinned SourceSteward
 repository. Like `cscribe` and `whr` it is a small, self-contained Go binary and is
 placed in the toolbox rather than in a bundle of its own. A future updater run
-resolves new stable SourceSteward releases through the normal toolbox path (tag
+resolves new stable Go releases through the normal toolbox path (tag
 prefix `v`, asset `stw_{version}_linux_{arch}.tar.gz`, publisher `SHA256SUMS`).
 Linux AMD64 and ARM64 archives were checked against `SHA256SUMS` and the release
 API digests on 2026-10-23; the darwin archives are not used in this Linux image.

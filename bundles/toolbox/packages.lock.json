@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "desired_digest": "10161e4d5dd26ee9f356b00b187253bd80b86cf0fd82069949052ec783d6a3a7",
-  "catalog_digest": "6d36e1b469677a69cb6862a6063b64bd2d8a9bffeee1df5aad0946771d72792f",
+  "catalog_digest": "08007472afa685641bf1157472cf4f3e57be5d0fe71b8ec5ed62505756bd21b0",
   "toolchains": {
     "zig-cc": {
       "amd64": {
@@ -288,7 +288,7 @@
       },
       "stw": {
         "version": "v0.2.1",
-        "url": "https://github.com/wstein/sourcesteward/releases/download/v0.2.1/stw_0.2.1_linux_amd64.tar.gz",
+        "url": "https://github.com/wstein/sourcesteward-go/releases/download/v0.2.1/stw_0.2.1_linux_amd64.tar.gz",
         "sha256": "33ef6a3610f3d0d3c2371d7f0de780be6d02827bd893d398f47d7c699137ffce",
         "verification": "publisher-sha256"
       },
@@ -634,7 +634,7 @@
       },
       "stw": {
         "version": "v0.2.1",
-        "url": "https://github.com/wstein/sourcesteward/releases/download/v0.2.1/stw_0.2.1_linux_arm64.tar.gz",
+        "url": "https://github.com/wstein/sourcesteward-go/releases/download/v0.2.1/stw_0.2.1_linux_arm64.tar.gz",
         "sha256": "1bcf09c58236085df360b7ca1994db53efe1b140b7589fb300ef6b833caa5ca9",
         "verification": "publisher-sha256"
       },

@@ -14,7 +14,7 @@ func TestStwOfficialStableRecipe(t *testing.T) {
 	if !ok {
 		t.Fatal("stw missing from catalog")
 	}
-	if p.Provider != "github" || p.Repository != "wstein/sourcesteward" || p.Normalization != "semver" || p.TagPrefix != "v" || p.Asset != "stw_{version}_linux_{arch}.tar.gz" || p.Verification != "official-or-download" {
+	if p.Provider != "github" || p.Repository != "wstein/sourcesteward-go" || p.Normalization != "semver" || p.TagPrefix != "v" || p.Asset != "stw_{version}_linux_{arch}.tar.gz" || p.Verification != "official-or-download" {
 		t.Fatalf("unexpected official recipe: %+v", p)
 	}
 	if p.Architectures["amd64"] != "amd64" || p.Architectures["arm64"] != "arm64" || len(p.Architectures) != 2 {
@@ -49,7 +49,7 @@ func TestStwOfficialStableRecipe(t *testing.T) {
 			t.Fatal("architecture versions differ")
 		}
 		version = pin.Version
-		want := "https://github.com/wstein/sourcesteward/releases/download/" + pin.Version + "/stw_" + normalized + "_linux_" + p.Architectures[arch] + ".tar.gz"
+		want := "https://github.com/wstein/sourcesteward-go/releases/download/" + pin.Version + "/stw_" + normalized + "_linux_" + p.Architectures[arch] + ".tar.gz"
 		if pin.URL != want || len(pin.SHA256) != 64 || pin.Verification != "publisher-sha256" {
 			t.Fatalf("invalid publisher-verified %s pin: %+v", arch, pin)
 		}
