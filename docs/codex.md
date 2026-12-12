@@ -35,7 +35,7 @@ The source inventory below describes the current lock; this publication retains 
 <!-- BEGIN GENERATED TOOL INVENTORY -->
 | Tool | Pinned version |
 | --- | --- |
-| codex | 0.177.3 |
+| codex | 0.177.4 |
 <!-- END GENERATED TOOL INVENTORY -->
 
 The [official stable release](https://github.com/openai/codex/releases/tag/rust-v0.162.1)
