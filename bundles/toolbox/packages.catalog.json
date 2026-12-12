@@ -1550,7 +1550,7 @@
     },
     "stw": {
       "provider": "github",
-      "repository": "wstein/sourcesteward",
+      "repository": "wstein/sourcesteward-go",
       "normalization": "semver",
       "tag_prefix": "v",
       "architectures": {
