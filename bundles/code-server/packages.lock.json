@@ -5,17 +5,17 @@
   "platforms": {
     "amd64": {
       "code-server": {
-        "version": "v4.149.1",
-        "url": "https://github.com/coder/code-server/releases/download/v4.149.1/code-server-4.149.1-linux-amd64.tar.gz",
-        "sha256": "28d330e82b77898d1340e8cc1cd9a811b5e6134e321120a93ae8f92e0241e2fe",
+        "version": "v4.150.0",
+        "url": "https://github.com/coder/code-server/releases/download/v4.150.0/code-server-4.150.0-linux-amd64.tar.gz",
+        "sha256": "d3f85e164e984c41c763fe15583a3c12644849fa353f10a04c48e96a5a4ff210",
         "verification": "publisher-sha256"
       }
     },
     "arm64": {
       "code-server": {
-        "version": "v4.149.1",
-        "url": "https://github.com/coder/code-server/releases/download/v4.149.1/code-server-4.149.1-linux-arm64.tar.gz",
-        "sha256": "4892a40b95b68cf3b839dff4b4e73eba1dbf8fc574a485604f735b635ff655a1",
+        "version": "v4.150.0",
+        "url": "https://github.com/coder/code-server/releases/download/v4.150.0/code-server-4.150.0-linux-arm64.tar.gz",
+        "sha256": "be3c30e6e4269081324c52347035f1cb50a9f2f7ff22ede7fe5a20a9a8894b59",
         "verification": "publisher-sha256"
       }
     }
