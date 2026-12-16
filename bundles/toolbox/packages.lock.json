@@ -87,9 +87,9 @@
         "verification": "publisher-sha256"
       },
       "fzf": {
-        "version": "v0.75.0",
-        "url": "https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-linux_amd64.tar.gz",
-        "sha256": "0d6640f83582d991cf429754baad64b07e3a4e439a6019670f4b91da1314141c",
+        "version": "v0.76.0",
+        "url": "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-linux_amd64.tar.gz",
+        "sha256": "7eb7b8db41cd3d996979cc816e79221613aa841ab895943b4156fca44177d4a5",
         "verification": "publisher-sha256"
       },
       "gh": {
@@ -135,9 +135,9 @@
         "verification": "publisher-sha256"
       },
       "hugo": {
-        "version": "v0.172.2",
-        "url": "https://github.com/gohugoio/hugo/releases/download/v0.172.2/hugo_0.172.2_linux-amd64.tar.gz",
-        "sha256": "8f27e562529248dad36756f6f21a9b9564bf0bfa0e6e1c7157c35c8469e32980",
+        "version": "v0.172.3",
+        "url": "https://github.com/gohugoio/hugo/releases/download/v0.172.3/hugo_0.172.3_linux-amd64.tar.gz",
+        "sha256": "b05a8b1bb32e36b4e87e83b9f3ea26ccb1376c52385b9e9b919ddcf4832ad57f",
         "verification": "publisher-sha256"
       },
       "hyperfine": {
@@ -159,9 +159,9 @@
         "verification": "publisher-sha256"
       },
       "jsonschema-cli": {
-        "version": "cli-v0.66.0",
-        "url": "https://github.com/Stranger6667/jsonschema/releases/download/cli-v0.66.0/jsonschema-cli-x86_64-unknown-linux-musl.tar.gz",
-        "sha256": "e0a875d9b3aea669cdbc2ab21858ad39666f79d1f6532ca5e8d293ea2012c231",
+        "version": "cli-v0.66.1",
+        "url": "https://github.com/Stranger6667/jsonschema/releases/download/cli-v0.66.1/jsonschema-cli-x86_64-unknown-linux-musl.tar.gz",
+        "sha256": "b15703c412e4b028eb7145be9273a75c0ff7744a0a17b0dd9d7bd1160527abe9",
         "verification": "publisher-sha256"
       },
       "just": {
@@ -189,9 +189,9 @@
         "verification": "publisher-sha256"
       },
       "mise": {
-        "version": "v2026.12.7",
-        "url": "https://github.com/jdx/mise/releases/download/v2026.12.7/mise-v2026.12.7-linux-x64-musl",
-        "sha256": "9a48b315dcb6661459462c0e484c4f078ae6fb57262881f6b112b60422b05957",
+        "version": "v2026.12.9",
+        "url": "https://github.com/jdx/mise/releases/download/v2026.12.9/mise-v2026.12.9-linux-x64-musl",
+        "sha256": "9e7a9f2d05819c7cc9842a6e2725e7c195f85ceb7abb256fc2fa637bc6549a61",
         "verification": "publisher-sha256"
       },
       "misspell": {
@@ -433,9 +433,9 @@
         "verification": "publisher-sha256"
       },
       "fzf": {
-        "version": "v0.75.0",
-        "url": "https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-linux_arm64.tar.gz",
-        "sha256": "bd0717badb6a5620387e014bb94209aac4d9eab6ab77b5348eabb0833aeb4d59",
+        "version": "v0.76.0",
+        "url": "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-linux_arm64.tar.gz",
+        "sha256": "1c392676742a34bbadbfd8d8b5223836016a6da9afdc35e6785e32d57d5e85b4",
         "verification": "publisher-sha256"
       },
       "gh": {
@@ -481,9 +481,9 @@
         "verification": "publisher-sha256"
       },
       "hugo": {
-        "version": "v0.172.2",
-        "url": "https://github.com/gohugoio/hugo/releases/download/v0.172.2/hugo_0.172.2_linux-arm64.tar.gz",
-        "sha256": "78f45e72941b75b9ebf301bd397758ff66a9f63c95b42ff2feb7113c0838bc66",
+        "version": "v0.172.3",
+        "url": "https://github.com/gohugoio/hugo/releases/download/v0.172.3/hugo_0.172.3_linux-arm64.tar.gz",
+        "sha256": "a8b0618de7db91fddc5f865ad85a45e50722452a09b988a6b74c569ac6b5b931",
         "verification": "publisher-sha256"
       },
       "hyperfine": {
@@ -505,9 +505,9 @@
         "verification": "publisher-sha256"
       },
       "jsonschema-cli": {
-        "version": "cli-v0.66.0",
-        "url": "https://github.com/Stranger6667/jsonschema/releases/download/cli-v0.66.0/jsonschema-cli-aarch64-unknown-linux-musl.tar.gz",
-        "sha256": "347829954f51e8980a5446a615645681b683b8ecba7ce456744f4d3de56c88f8",
+        "version": "cli-v0.66.1",
+        "url": "https://github.com/Stranger6667/jsonschema/releases/download/cli-v0.66.1/jsonschema-cli-aarch64-unknown-linux-musl.tar.gz",
+        "sha256": "158b71c779268a637949e541862f6ba589ee181ca334f64460e826705c6082e6",
         "verification": "publisher-sha256"
       },
       "just": {
@@ -535,9 +535,9 @@
         "verification": "publisher-sha256"
       },
       "mise": {
-        "version": "v2026.12.7",
-        "url": "https://github.com/jdx/mise/releases/download/v2026.12.7/mise-v2026.12.7-linux-arm64-musl",
-        "sha256": "19e871b92ed403906b257a2889e71ea2daf729d13a0e49303f179f3e90b2200b",
+        "version": "v2026.12.9",
+        "url": "https://github.com/jdx/mise/releases/download/v2026.12.9/mise-v2026.12.9-linux-arm64-musl",
+        "sha256": "e0326d9097da56f8cbc8f8bc82e7c22dcaf51632e26edd6a6485e4df4a7cfe0c",
         "verification": "publisher-sha256"
       },
       "misspell": {
