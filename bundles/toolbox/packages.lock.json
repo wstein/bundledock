@@ -189,9 +189,9 @@
         "verification": "publisher-sha256"
       },
       "mise": {
-        "version": "v2026.12.9",
-        "url": "https://github.com/jdx/mise/releases/download/v2026.12.9/mise-v2026.12.9-linux-x64-musl",
-        "sha256": "9e7a9f2d05819c7cc9842a6e2725e7c195f85ceb7abb256fc2fa637bc6549a61",
+        "version": "v2026.12.10",
+        "url": "https://github.com/jdx/mise/releases/download/v2026.12.10/mise-v2026.12.10-linux-x64-musl",
+        "sha256": "c8e14b5921c56735417a9d9b5e54f18d829f26905a142d3584a7dace80b21b98",
         "verification": "publisher-sha256"
       },
       "misspell": {
@@ -329,9 +329,9 @@
         "verification": "publisher-sha256"
       },
       "uv": {
-        "version": "0.13.15",
-        "url": "https://github.com/astral-sh/uv/releases/download/0.13.15/uv-x86_64-unknown-linux-musl.tar.gz",
-        "sha256": "9312d81a64fc84137f4dadcd7159dbe5d646abb5d1d409a7f3c5a3ba2f6eed3b",
+        "version": "0.13.16",
+        "url": "https://github.com/astral-sh/uv/releases/download/0.13.16/uv-x86_64-unknown-linux-musl.tar.gz",
+        "sha256": "c8fea3319e17287db480499fc84d24047001f5d556415e119101efefa16b1121",
         "verification": "publisher-sha256"
       },
       "watchexec": {
@@ -535,9 +535,9 @@
         "verification": "publisher-sha256"
       },
       "mise": {
-        "version": "v2026.12.9",
-        "url": "https://github.com/jdx/mise/releases/download/v2026.12.9/mise-v2026.12.9-linux-arm64-musl",
-        "sha256": "e0326d9097da56f8cbc8f8bc82e7c22dcaf51632e26edd6a6485e4df4a7cfe0c",
+        "version": "v2026.12.10",
+        "url": "https://github.com/jdx/mise/releases/download/v2026.12.10/mise-v2026.12.10-linux-arm64-musl",
+        "sha256": "082f139671d9595461e7c26f2847b076c55b58823d539265da9aaa85a4e962ad",
         "verification": "publisher-sha256"
       },
       "misspell": {
@@ -675,9 +675,9 @@
         "verification": "publisher-sha256"
       },
       "uv": {
-        "version": "0.13.15",
-        "url": "https://github.com/astral-sh/uv/releases/download/0.13.15/uv-aarch64-unknown-linux-musl.tar.gz",
-        "sha256": "eab6756903bfbaf27015064efa62cf673666824af90cae099f5ba309005fd133",
+        "version": "0.13.16",
+        "url": "https://github.com/astral-sh/uv/releases/download/0.13.16/uv-aarch64-unknown-linux-musl.tar.gz",
+        "sha256": "c77507dc9736990c165d85d770dd71429145adbca18e26e08a0576d095521511",
         "verification": "publisher-sha256"
       },
       "watchexec": {
