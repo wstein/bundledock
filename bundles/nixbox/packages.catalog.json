@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "nixpkgs": {
-    "rev": "082643466abda56ec087bdb1279e1e1777d9c5ca",
-    "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1143038.082643466abd/nixexprs.tar.zst",
-    "narHash": "sha256-rrESBejJ76eo7ISTjkVgk3qG+mdCPpFF0JBjiuhNygU="
+    "rev": "dab4bb3309c761dbe4c8fec6626053983fe8159c",
+    "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1143510.dab4bb3309c7/nixexprs.tar.zst",
+    "narHash": "sha256-gEU9IYTaJC/dDdFkSE80e9ZV1WJhbU2X6Y4WdMpw040="
   },
   "cache": {
     "url": "https://cache.nixos.org",

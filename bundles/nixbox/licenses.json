@@ -1,5 +1,5 @@
 {
- "nixpkgs_rev": "082643466abda56ec087bdb1279e1e1777d9c5ca",
+ "nixpkgs_rev": "dab4bb3309c761dbe4c8fec6626053983fe8159c",
  "platforms": {
   "amd64": {
    "/nix/store/0bizdwfhzhx2xscsj7plfqkwp1vs6dad-zlib-ng-2.3.3": {
