@@ -11,9 +11,9 @@
         "verification": "publisher-sha256"
       },
       "delta": {
-        "version": "0.23.0",
-        "url": "https://github.com/dandavison/delta/releases/download/0.23.0/delta-0.23.0-x86_64-unknown-linux-musl.tar.gz",
-        "sha256": "1472cad04c27ef25e986a04bdec77f8eb0c2ba3b1a8c9c0a5ac5440e2a10c17a",
+        "version": "0.24.0",
+        "url": "https://github.com/dandavison/delta/releases/download/0.24.0/delta-0.24.0-x86_64-unknown-linux-musl.tar.gz",
+        "sha256": "8f5ad5abdb78a5989ec57c3bfe242df13215815944ccdc43e71a0be3655a5b58",
         "verification": "publisher-sha256"
       },
       "difftastic": {
@@ -61,9 +61,9 @@
         "verification": "publisher-sha256"
       },
       "delta": {
-        "version": "0.23.0",
-        "url": "https://github.com/dandavison/delta/releases/download/0.23.0/delta-0.23.0-aarch64-unknown-linux-gnu.tar.gz",
-        "sha256": "372f3247b8a53201f254a914afebf168e56428d2bb4a2066c6cdf917c6a2ba21",
+        "version": "0.24.0",
+        "url": "https://github.com/dandavison/delta/releases/download/0.24.0/delta-0.24.0-aarch64-unknown-linux-gnu.tar.gz",
+        "sha256": "99ee3d12dc6fb5d3c13b6ffbef4f7f877dc98d3479e702afb82c5bf75c9ff736",
         "verification": "publisher-sha256"
       },
       "difftastic": {
