@@ -51,9 +51,9 @@
         "verification": "publisher-sha256"
       },
       "cosign": {
-        "version": "v3.1.6",
-        "url": "https://github.com/sigstore/cosign/releases/download/v3.1.6/cosign-linux-amd64",
-        "sha256": "318a99ade4156a0c4113aa983b46c0a0830fa7896a096c63121ee47b610a94c6",
+        "version": "v3.1.7",
+        "url": "https://github.com/sigstore/cosign/releases/download/v3.1.7/cosign-linux-amd64",
+        "sha256": "51c91de4d1a42872db0067b48518175e8cb08f6c1d53c21bdc8cb1c552f53afe",
         "verification": "publisher-sha256"
       },
       "cscribe": {
@@ -189,9 +189,9 @@
         "verification": "publisher-sha256"
       },
       "mise": {
-        "version": "v2026.12.10",
-        "url": "https://github.com/jdx/mise/releases/download/v2026.12.10/mise-v2026.12.10-linux-x64-musl",
-        "sha256": "c8e14b5921c56735417a9d9b5e54f18d829f26905a142d3584a7dace80b21b98",
+        "version": "v2026.12.11",
+        "url": "https://github.com/jdx/mise/releases/download/v2026.12.11/mise-v2026.12.11-linux-x64-musl",
+        "sha256": "9105493d99e68a8ac45f3214cce33876b619e7d77f6686806068235f30208b12",
         "verification": "publisher-sha256"
       },
       "misspell": {
@@ -213,9 +213,9 @@
         "verification": "publisher-sha256"
       },
       "opentofu": {
-        "version": "v1.13.11",
-        "url": "https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_linux_amd64.tar.gz",
-        "sha256": "a1a6709a90d0e83a8ad8108df9a1aeec7e9d33127670e5a4ccbe244125a79e44",
+        "version": "v1.13.12",
+        "url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_amd64.tar.gz",
+        "sha256": "febcebe26ebe2929634b30af516666aa37ca41a96d327c05282180e3f135eaa7",
         "verification": "publisher-sha256"
       },
       "pinact": {
@@ -237,9 +237,9 @@
         "verification": "publisher-sha256"
       },
       "ruff": {
-        "version": "0.17.7",
-        "url": "https://github.com/astral-sh/ruff/releases/download/0.17.7/ruff-x86_64-unknown-linux-musl.tar.gz",
-        "sha256": "f1be1196d663ca7cb4809fdb9fa1739987e6b4bde5a34b3b699d489199cdc212",
+        "version": "0.17.8",
+        "url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-x86_64-unknown-linux-musl.tar.gz",
+        "sha256": "fdd7fac9ac7658db5c045c6683438e08e3f524f9bad68ed7e898b96e3915b96e",
         "verification": "publisher-sha256"
       },
       "scc": {
@@ -311,9 +311,9 @@
         "verification": "publisher-sha256"
       },
       "trufflehog": {
-        "version": "v3.100.1",
-        "url": "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.1/trufflehog_3.100.1_linux_amd64.tar.gz",
-        "sha256": "b2460688116f29ce33f1afe16d14fef3fa3db928e74ba55a6c9fed392c60ad69",
+        "version": "v3.100.2",
+        "url": "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.2/trufflehog_3.100.2_linux_amd64.tar.gz",
+        "sha256": "95768c11ecada399e88df145e9ea00fee3a83f473a63498892b492b168b06ee6",
         "verification": "publisher-sha256"
       },
       "typos": {
@@ -329,9 +329,9 @@
         "verification": "publisher-sha256"
       },
       "uv": {
-        "version": "0.13.17",
-        "url": "https://github.com/astral-sh/uv/releases/download/0.13.17/uv-x86_64-unknown-linux-musl.tar.gz",
-        "sha256": "fc144c577172cbfa374cba6d7c5495007e9d176cc8eea57b028797e8cce817d5",
+        "version": "0.14.0",
+        "url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-x86_64-unknown-linux-musl.tar.gz",
+        "sha256": "faea6f7a44be208b108a0356a889cad02491e558920276c8622cf8c9d2caca08",
         "verification": "publisher-sha256"
       },
       "watchexec": {
@@ -397,9 +397,9 @@
         "verification": "publisher-sha256"
       },
       "cosign": {
-        "version": "v3.1.6",
-        "url": "https://github.com/sigstore/cosign/releases/download/v3.1.6/cosign-linux-arm64",
-        "sha256": "bbb2ebc765f483cf9fac42da8763dddc2b55b350ee12ea0c44a520a6d6d52334",
+        "version": "v3.1.7",
+        "url": "https://github.com/sigstore/cosign/releases/download/v3.1.7/cosign-linux-arm64",
+        "sha256": "c84ae4e7cf6e53144927a255cc74f160d737d916332d2e78eec681ec33b90977",
         "verification": "publisher-sha256"
       },
       "cscribe": {
@@ -535,9 +535,9 @@
         "verification": "publisher-sha256"
       },
       "mise": {
-        "version": "v2026.12.10",
-        "url": "https://github.com/jdx/mise/releases/download/v2026.12.10/mise-v2026.12.10-linux-arm64-musl",
-        "sha256": "082f139671d9595461e7c26f2847b076c55b58823d539265da9aaa85a4e962ad",
+        "version": "v2026.12.11",
+        "url": "https://github.com/jdx/mise/releases/download/v2026.12.11/mise-v2026.12.11-linux-arm64-musl",
+        "sha256": "64f7fbc5056b588bd3cd02ec2cd4088db38e595141b12f97daf5842a354d3d5f",
         "verification": "publisher-sha256"
       },
       "misspell": {
@@ -559,9 +559,9 @@
         "verification": "publisher-sha256"
       },
       "opentofu": {
-        "version": "v1.13.11",
-        "url": "https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_linux_arm64.tar.gz",
-        "sha256": "f161e2190a1b1c743748bc73acb2a0d9f139e01334d10fbf5213ced0cf7484aa",
+        "version": "v1.13.12",
+        "url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_arm64.tar.gz",
+        "sha256": "527353c62e14b9204064511e0b41edf01891e920f4ae916bf729513ac850ddc1",
         "verification": "publisher-sha256"
       },
       "pinact": {
@@ -583,9 +583,9 @@
         "verification": "publisher-sha256"
       },
       "ruff": {
-        "version": "0.17.7",
-        "url": "https://github.com/astral-sh/ruff/releases/download/0.17.7/ruff-aarch64-unknown-linux-musl.tar.gz",
-        "sha256": "884bfa9e9b31a667ae92354a9ed8726db026202dd7e4acc8796c705c288793e9",
+        "version": "0.17.8",
+        "url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-aarch64-unknown-linux-musl.tar.gz",
+        "sha256": "4c2f3c40d424e66fb888fad9b4fdae1f08459f45ddd09bb5b517cbdeac41e2aa",
         "verification": "publisher-sha256"
       },
       "scc": {
@@ -657,9 +657,9 @@
         "verification": "publisher-sha256"
       },
       "trufflehog": {
-        "version": "v3.100.1",
-        "url": "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.1/trufflehog_3.100.1_linux_arm64.tar.gz",
-        "sha256": "017b4f2124199c164579caff85c07839be1c79f6e5908b0f1dd3bccc775c6452",
+        "version": "v3.100.2",
+        "url": "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.2/trufflehog_3.100.2_linux_arm64.tar.gz",
+        "sha256": "50c31206b9a4e8db118b673af3085d5b4d326d73e472219232724bf0a2685a63",
         "verification": "publisher-sha256"
       },
       "typos": {
@@ -675,9 +675,9 @@
         "verification": "publisher-sha256"
       },
       "uv": {
-        "version": "0.13.17",
-        "url": "https://github.com/astral-sh/uv/releases/download/0.13.17/uv-aarch64-unknown-linux-musl.tar.gz",
-        "sha256": "3dbbf7b37a9d0af4522ac710a56b76217ee99679f4aded4b1ceb6f72ee37d825",
+        "version": "0.14.0",
+        "url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-aarch64-unknown-linux-musl.tar.gz",
+        "sha256": "b2e6fd5c9810c7a510850c23d53b673c46c38cbdf88c20c20a4e2f2fcc6c699c",
         "verification": "publisher-sha256"
       },
       "watchexec": {
