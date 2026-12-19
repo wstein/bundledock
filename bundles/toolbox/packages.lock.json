@@ -123,9 +123,9 @@
         "verification": "publisher-sha256"
       },
       "hadolint": {
-        "version": "v2.16.1",
-        "url": "https://github.com/hadolint/hadolint/releases/download/v2.16.1/hadolint-linux-x86_64",
-        "sha256": "a61d39d96e6567f80066a978f37374116392ebae7024f1e09130eb1c96402244",
+        "version": "v2.17.0",
+        "url": "https://github.com/hadolint/hadolint/releases/download/v2.17.0/hadolint-linux-x86_64",
+        "sha256": "f6b18723466c74b16396a3d9a7018a7822592978a7246ddb6f4e2de1357706b3",
         "verification": "publisher-sha256"
       },
       "herdr": {
@@ -135,9 +135,9 @@
         "verification": "publisher-sha256"
       },
       "hugo": {
-        "version": "v0.172.3",
-        "url": "https://github.com/gohugoio/hugo/releases/download/v0.172.3/hugo_0.172.3_linux-amd64.tar.gz",
-        "sha256": "b05a8b1bb32e36b4e87e83b9f3ea26ccb1376c52385b9e9b919ddcf4832ad57f",
+        "version": "v0.172.4",
+        "url": "https://github.com/gohugoio/hugo/releases/download/v0.172.4/hugo_0.172.4_linux-amd64.tar.gz",
+        "sha256": "e7a5c3373338eea0dad89f13a612ea2885cf60b25d72f33ce772f4a6f9a82a14",
         "verification": "publisher-sha256"
       },
       "hyperfine": {
@@ -189,9 +189,9 @@
         "verification": "publisher-sha256"
       },
       "mise": {
-        "version": "v2026.12.11",
-        "url": "https://github.com/jdx/mise/releases/download/v2026.12.11/mise-v2026.12.11-linux-x64-musl",
-        "sha256": "9105493d99e68a8ac45f3214cce33876b619e7d77f6686806068235f30208b12",
+        "version": "v2026.12.12",
+        "url": "https://github.com/jdx/mise/releases/download/v2026.12.12/mise-v2026.12.12-linux-x64-musl",
+        "sha256": "7b130a79144013d061e64ad7fd18815a261ad94b78ee5ab42eb750a5d2160dce",
         "verification": "publisher-sha256"
       },
       "misspell": {
@@ -469,9 +469,9 @@
         "verification": "publisher-sha256"
       },
       "hadolint": {
-        "version": "v2.16.1",
-        "url": "https://github.com/hadolint/hadolint/releases/download/v2.16.1/hadolint-linux-arm64",
-        "sha256": "1456de767eff1cdd566a4a2f73d600f98d9f7af7e010212de98b40a02e02802e",
+        "version": "v2.17.0",
+        "url": "https://github.com/hadolint/hadolint/releases/download/v2.17.0/hadolint-linux-arm64",
+        "sha256": "10253e832d05a2a0abeae267260d2b046517b7e6249340f55672b6eb300f6ecf",
         "verification": "publisher-sha256"
       },
       "herdr": {
@@ -481,9 +481,9 @@
         "verification": "publisher-sha256"
       },
       "hugo": {
-        "version": "v0.172.3",
-        "url": "https://github.com/gohugoio/hugo/releases/download/v0.172.3/hugo_0.172.3_linux-arm64.tar.gz",
-        "sha256": "a8b0618de7db91fddc5f865ad85a45e50722452a09b988a6b74c569ac6b5b931",
+        "version": "v0.172.4",
+        "url": "https://github.com/gohugoio/hugo/releases/download/v0.172.4/hugo_0.172.4_linux-arm64.tar.gz",
+        "sha256": "71d0878bd8bc87d4e7ea287286cba5d2d12bb54a81f58a630323fe425eb8c0a6",
         "verification": "publisher-sha256"
       },
       "hyperfine": {
@@ -535,9 +535,9 @@
         "verification": "publisher-sha256"
       },
       "mise": {
-        "version": "v2026.12.11",
-        "url": "https://github.com/jdx/mise/releases/download/v2026.12.11/mise-v2026.12.11-linux-arm64-musl",
-        "sha256": "64f7fbc5056b588bd3cd02ec2cd4088db38e595141b12f97daf5842a354d3d5f",
+        "version": "v2026.12.12",
+        "url": "https://github.com/jdx/mise/releases/download/v2026.12.12/mise-v2026.12.12-linux-arm64-musl",
+        "sha256": "946ad6dbc98774366e8e5000e1e5b78a099163d0dd8a45a9e178ece8195a01e4",
         "verification": "publisher-sha256"
       },
       "misspell": {
