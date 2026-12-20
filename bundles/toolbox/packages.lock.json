@@ -165,9 +165,9 @@
         "verification": "publisher-sha256"
       },
       "just": {
-        "version": "1.59.0",
-        "url": "https://github.com/casey/just/releases/download/1.59.0/just-1.59.0-x86_64-unknown-linux-musl.tar.gz",
-        "sha256": "409044617b6f06517c1035e55ca38c8c856ff8b650e41bc2aa1ef82d5903a23e",
+        "version": "1.60.0",
+        "url": "https://github.com/casey/just/releases/download/1.60.0/just-1.60.0-x86_64-unknown-linux-musl.tar.gz",
+        "sha256": "c8f0c3c43a4ad4061857a491dce23427f2828f24cff2ebb6dd8d8024ba79a131",
         "verification": "publisher-sha256"
       },
       "lazygit": {
@@ -189,9 +189,9 @@
         "verification": "publisher-sha256"
       },
       "mise": {
-        "version": "v2026.12.12",
-        "url": "https://github.com/jdx/mise/releases/download/v2026.12.12/mise-v2026.12.12-linux-x64-musl",
-        "sha256": "7b130a79144013d061e64ad7fd18815a261ad94b78ee5ab42eb750a5d2160dce",
+        "version": "v2026.12.14",
+        "url": "https://github.com/jdx/mise/releases/download/v2026.12.14/mise-v2026.12.14-linux-x64-musl",
+        "sha256": "46491100ac629d2f9c1419c19c54384d0cc6e1b432a93cca792591dbc7c210a0",
         "verification": "publisher-sha256"
       },
       "misspell": {
@@ -207,9 +207,9 @@
         "verification": "tls-download-sha256"
       },
       "nu": {
-        "version": "0.117.0",
-        "url": "https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-x86_64-unknown-linux-musl.tar.gz",
-        "sha256": "2b808786d44af41170a29f8b9a15b5113bb6ea5dda9221098eca932f8a149924",
+        "version": "0.118.0",
+        "url": "https://github.com/nushell/nushell/releases/download/0.118.0/nu-0.118.0-x86_64-unknown-linux-musl.tar.gz",
+        "sha256": "e092c5e6ce99401850b12cc7e8e7ff642c5f976db13130e2a2add7e4f2b87b56",
         "verification": "publisher-sha256"
       },
       "opentofu": {
@@ -281,9 +281,9 @@
         "toolchain": "zig-cc"
       },
       "starship": {
-        "version": "v1.28.0",
-        "url": "https://github.com/starship/starship/releases/download/v1.28.0/starship-x86_64-unknown-linux-musl.tar.gz",
-        "sha256": "fbb1a6b10f148b0cc7a174601430d0f29b80df2a115f2ab2cfc3b1c744df0e04",
+        "version": "v1.28.1",
+        "url": "https://github.com/starship/starship/releases/download/v1.28.1/starship-x86_64-unknown-linux-musl.tar.gz",
+        "sha256": "e37c84a07c3ed34da273934c2474380ddac1f1c67a6593051e8a938b04e3e168",
         "verification": "publisher-sha256"
       },
       "stw": {
@@ -511,9 +511,9 @@
         "verification": "publisher-sha256"
       },
       "just": {
-        "version": "1.59.0",
-        "url": "https://github.com/casey/just/releases/download/1.59.0/just-1.59.0-aarch64-unknown-linux-musl.tar.gz",
-        "sha256": "23871b1702bfd550fb5f901778fd4290ecf2ee034a45a889fbe96d89b188086d",
+        "version": "1.60.0",
+        "url": "https://github.com/casey/just/releases/download/1.60.0/just-1.60.0-aarch64-unknown-linux-musl.tar.gz",
+        "sha256": "0f87f3faa0b6de4316e75e599543d9011476299702015191ad085870466125ca",
         "verification": "publisher-sha256"
       },
       "lazygit": {
@@ -535,9 +535,9 @@
         "verification": "publisher-sha256"
       },
       "mise": {
-        "version": "v2026.12.12",
-        "url": "https://github.com/jdx/mise/releases/download/v2026.12.12/mise-v2026.12.12-linux-arm64-musl",
-        "sha256": "946ad6dbc98774366e8e5000e1e5b78a099163d0dd8a45a9e178ece8195a01e4",
+        "version": "v2026.12.14",
+        "url": "https://github.com/jdx/mise/releases/download/v2026.12.14/mise-v2026.12.14-linux-arm64-musl",
+        "sha256": "c6d5b49b9b11d80c833deb0e41d1230d9d489c6a65d32ea8d988d0c70392d132",
         "verification": "publisher-sha256"
       },
       "misspell": {
@@ -553,9 +553,9 @@
         "verification": "tls-download-sha256"
       },
       "nu": {
-        "version": "0.117.0",
-        "url": "https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-aarch64-unknown-linux-musl.tar.gz",
-        "sha256": "19966b94ae19f52e2cf0402cb99844ddfa06e2361cf6c77b1b2e29abd17e9188",
+        "version": "0.118.0",
+        "url": "https://github.com/nushell/nushell/releases/download/0.118.0/nu-0.118.0-aarch64-unknown-linux-musl.tar.gz",
+        "sha256": "0d3c1a8db25e21b922c48a6b7837b9ed09e4e12fe1b215942f8145605de1e6ec",
         "verification": "publisher-sha256"
       },
       "opentofu": {
@@ -627,9 +627,9 @@
         "toolchain": "zig-cc"
       },
       "starship": {
-        "version": "v1.28.0",
-        "url": "https://github.com/starship/starship/releases/download/v1.28.0/starship-aarch64-unknown-linux-musl.tar.gz",
-        "sha256": "d29296faadd11db877086492dca0a3e8bb042ddaf9c3501323102a35ea20a499",
+        "version": "v1.28.1",
+        "url": "https://github.com/starship/starship/releases/download/v1.28.1/starship-aarch64-unknown-linux-musl.tar.gz",
+        "sha256": "d75976c3c9dc52da148657e7615ac04f7aa93ae0c87e5c67cd938e252812bdb4",
         "verification": "publisher-sha256"
       },
       "stw": {
