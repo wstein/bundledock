@@ -159,9 +159,9 @@
         "verification": "publisher-sha256"
       },
       "jsonschema-cli": {
-        "version": "cli-v0.66.1",
-        "url": "https://github.com/Stranger6667/jsonschema/releases/download/cli-v0.66.1/jsonschema-cli-x86_64-unknown-linux-musl.tar.gz",
-        "sha256": "b15703c412e4b028eb7145be9273a75c0ff7744a0a17b0dd9d7bd1160527abe9",
+        "version": "cli-v0.67.0",
+        "url": "https://github.com/Stranger6667/jsonschema/releases/download/cli-v0.67.0/jsonschema-cli-x86_64-unknown-linux-musl.tar.gz",
+        "sha256": "7bb0cb44f42591c40541835450bc636a9a61669125a394aab193671225311af0",
         "verification": "publisher-sha256"
       },
       "just": {
@@ -505,9 +505,9 @@
         "verification": "publisher-sha256"
       },
       "jsonschema-cli": {
-        "version": "cli-v0.66.1",
-        "url": "https://github.com/Stranger6667/jsonschema/releases/download/cli-v0.66.1/jsonschema-cli-aarch64-unknown-linux-musl.tar.gz",
-        "sha256": "158b71c779268a637949e541862f6ba589ee181ca334f64460e826705c6082e6",
+        "version": "cli-v0.67.0",
+        "url": "https://github.com/Stranger6667/jsonschema/releases/download/cli-v0.67.0/jsonschema-cli-aarch64-unknown-linux-musl.tar.gz",
+        "sha256": "21745b1841feb684826055f96583bf46045aed01003c7f6d80be0c9de61b4dcc",
         "verification": "publisher-sha256"
       },
       "just": {
