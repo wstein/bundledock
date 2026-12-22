@@ -81,9 +81,9 @@
         "verification": "publisher-sha256"
       },
       "fish": {
-        "version": "4.9.3",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/4.9.3/fish-4.9.3-linux-x86_64.tar.xz",
-        "sha256": "8f643d10ad1abb0ef7072764c01ceb5cf61b2d373fda400cf60f0bad69b7e095",
+        "version": "4.10.0",
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/4.10.0/fish-4.10.0-linux-x86_64.tar.xz",
+        "sha256": "32c1128e4d1c1549b2309bce6aeda0019ecb7edb0bd0218073a6e617e094e58f",
         "verification": "publisher-sha256"
       },
       "fzf": {
@@ -189,9 +189,9 @@
         "verification": "publisher-sha256"
       },
       "mise": {
-        "version": "v2026.12.14",
-        "url": "https://github.com/jdx/mise/releases/download/v2026.12.14/mise-v2026.12.14-linux-x64-musl",
-        "sha256": "46491100ac629d2f9c1419c19c54384d0cc6e1b432a93cca792591dbc7c210a0",
+        "version": "v2026.12.15",
+        "url": "https://github.com/jdx/mise/releases/download/v2026.12.15/mise-v2026.12.15-linux-x64-musl",
+        "sha256": "69e7aef59cce995cfa96bed8f0b5ae3525d152fcf81a6ade41e01d9ed6dae5d1",
         "verification": "publisher-sha256"
       },
       "misspell": {
@@ -427,9 +427,9 @@
         "verification": "publisher-sha256"
       },
       "fish": {
-        "version": "4.9.3",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/4.9.3/fish-4.9.3-linux-aarch64.tar.xz",
-        "sha256": "57349f0111728c64b703a84e611aa97ff4d1fa8466385d64e67bd5bc3ffa49fc",
+        "version": "4.10.0",
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/4.10.0/fish-4.10.0-linux-aarch64.tar.xz",
+        "sha256": "9565abfb3c873a542728ff9a2f9748971c9067d67362f4280fa86ae62502c5d6",
         "verification": "publisher-sha256"
       },
       "fzf": {
@@ -535,9 +535,9 @@
         "verification": "publisher-sha256"
       },
       "mise": {
-        "version": "v2026.12.14",
-        "url": "https://github.com/jdx/mise/releases/download/v2026.12.14/mise-v2026.12.14-linux-arm64-musl",
-        "sha256": "c6d5b49b9b11d80c833deb0e41d1230d9d489c6a65d32ea8d988d0c70392d132",
+        "version": "v2026.12.15",
+        "url": "https://github.com/jdx/mise/releases/download/v2026.12.15/mise-v2026.12.15-linux-arm64-musl",
+        "sha256": "fe04b14637dc1347f1dea57281bbf926470e51dce4d01c78005b0171527d9d01",
         "verification": "publisher-sha256"
       },
       "misspell": {
