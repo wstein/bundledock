@@ -81,9 +81,9 @@
         "verification": "publisher-sha256"
       },
       "fish": {
-        "version": "4.9.3",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/4.9.3/fish-4.9.3-linux-x86_64.tar.xz",
-        "sha256": "8f643d10ad1abb0ef7072764c01ceb5cf61b2d373fda400cf60f0bad69b7e095",
+        "version": "4.10.0",
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/4.10.0/fish-4.10.0-linux-x86_64.tar.xz",
+        "sha256": "94536e26ee0edfc849ca6fa51dd43250365d3f26f17340a1d54af1749c8ffae6",
         "verification": "publisher-sha256"
       },
       "fzf": {
@@ -135,9 +135,9 @@
         "verification": "publisher-sha256"
       },
       "hugo": {
-        "version": "v0.172.4",
-        "url": "https://github.com/gohugoio/hugo/releases/download/v0.172.4/hugo_0.172.4_linux-amd64.tar.gz",
-        "sha256": "e7a5c3373338eea0dad89f13a612ea2885cf60b25d72f33ce772f4a6f9a82a14",
+        "version": "v0.173.1",
+        "url": "https://github.com/gohugoio/hugo/releases/download/v0.173.1/hugo_0.173.1_linux-amd64.tar.gz",
+        "sha256": "0cc7262712d5e0da6a391c2d50d5aad54c49a7a42cb5e26c34a0ff7621eb3ab7",
         "verification": "publisher-sha256"
       },
       "hyperfine": {
@@ -189,9 +189,9 @@
         "verification": "publisher-sha256"
       },
       "mise": {
-        "version": "v2026.12.14",
-        "url": "https://github.com/jdx/mise/releases/download/v2026.12.14/mise-v2026.12.14-linux-x64-musl",
-        "sha256": "46491100ac629d2f9c1419c19c54384d0cc6e1b432a93cca792591dbc7c210a0",
+        "version": "v2026.12.16",
+        "url": "https://github.com/jdx/mise/releases/download/v2026.12.16/mise-v2026.12.16-linux-x64-musl",
+        "sha256": "a2d7f681e9e704a519f2e95f61f9602cc7977b33c58411667575e3974981debf",
         "verification": "publisher-sha256"
       },
       "misspell": {
@@ -213,9 +213,9 @@
         "verification": "publisher-sha256"
       },
       "opentofu": {
-        "version": "v1.13.12",
-        "url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_amd64.tar.gz",
-        "sha256": "febcebe26ebe2929634b30af516666aa37ca41a96d327c05282180e3f135eaa7",
+        "version": "v1.13.13",
+        "url": "https://github.com/opentofu/opentofu/releases/download/v1.13.13/tofu_1.13.13_linux_amd64.tar.gz",
+        "sha256": "a3abfbe70027d0fe860b3c47d8fb4cdc7c306a74cc7ffaf1761cd7a99234088f",
         "verification": "publisher-sha256"
       },
       "pinact": {
@@ -311,9 +311,9 @@
         "verification": "publisher-sha256"
       },
       "trufflehog": {
-        "version": "v3.100.2",
-        "url": "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.2/trufflehog_3.100.2_linux_amd64.tar.gz",
-        "sha256": "95768c11ecada399e88df145e9ea00fee3a83f473a63498892b492b168b06ee6",
+        "version": "v3.101.0",
+        "url": "https://github.com/trufflesecurity/trufflehog/releases/download/v3.101.0/trufflehog_3.101.0_linux_amd64.tar.gz",
+        "sha256": "6e23e5a51c4be627243c31300c3b00f0aa8582d8de691c6be1d0a0b4e4108b67",
         "verification": "publisher-sha256"
       },
       "typos": {
@@ -427,9 +427,9 @@
         "verification": "publisher-sha256"
       },
       "fish": {
-        "version": "4.9.3",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/4.9.3/fish-4.9.3-linux-aarch64.tar.xz",
-        "sha256": "57349f0111728c64b703a84e611aa97ff4d1fa8466385d64e67bd5bc3ffa49fc",
+        "version": "4.10.0",
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/4.10.0/fish-4.10.0-linux-aarch64.tar.xz",
+        "sha256": "9565abfb3c873a542728ff9a2f9748971c9067d67362f4280fa86ae62502c5d6",
         "verification": "publisher-sha256"
       },
       "fzf": {
@@ -481,9 +481,9 @@
         "verification": "publisher-sha256"
       },
       "hugo": {
-        "version": "v0.172.4",
-        "url": "https://github.com/gohugoio/hugo/releases/download/v0.172.4/hugo_0.172.4_linux-arm64.tar.gz",
-        "sha256": "71d0878bd8bc87d4e7ea287286cba5d2d12bb54a81f58a630323fe425eb8c0a6",
+        "version": "v0.173.1",
+        "url": "https://github.com/gohugoio/hugo/releases/download/v0.173.1/hugo_0.173.1_linux-arm64.tar.gz",
+        "sha256": "30b7e9a83042e2696227d90fffd86068b51eab69f3de10c77eaae4556f554e5b",
         "verification": "publisher-sha256"
       },
       "hyperfine": {
@@ -535,9 +535,9 @@
         "verification": "publisher-sha256"
       },
       "mise": {
-        "version": "v2026.12.14",
-        "url": "https://github.com/jdx/mise/releases/download/v2026.12.14/mise-v2026.12.14-linux-arm64-musl",
-        "sha256": "c6d5b49b9b11d80c833deb0e41d1230d9d489c6a65d32ea8d988d0c70392d132",
+        "version": "v2026.12.16",
+        "url": "https://github.com/jdx/mise/releases/download/v2026.12.16/mise-v2026.12.16-linux-arm64-musl",
+        "sha256": "248ff967c1ef1a96ea69fe4aa94c138c5b86fa00ac3c2feae7774fb1f4cc079e",
         "verification": "publisher-sha256"
       },
       "misspell": {
@@ -559,9 +559,9 @@
         "verification": "publisher-sha256"
       },
       "opentofu": {
-        "version": "v1.13.12",
-        "url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_arm64.tar.gz",
-        "sha256": "527353c62e14b9204064511e0b41edf01891e920f4ae916bf729513ac850ddc1",
+        "version": "v1.13.13",
+        "url": "https://github.com/opentofu/opentofu/releases/download/v1.13.13/tofu_1.13.13_linux_arm64.tar.gz",
+        "sha256": "379df860e3b0961bb78d25762a6ef2b670a461cf40df4da9684221b4d9625a8e",
         "verification": "publisher-sha256"
       },
       "pinact": {
@@ -657,9 +657,9 @@
         "verification": "publisher-sha256"
       },
       "trufflehog": {
-        "version": "v3.100.2",
-        "url": "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.2/trufflehog_3.100.2_linux_arm64.tar.gz",
-        "sha256": "50c31206b9a4e8db118b673af3085d5b4d326d73e472219232724bf0a2685a63",
+        "version": "v3.101.0",
+        "url": "https://github.com/trufflesecurity/trufflehog/releases/download/v3.101.0/trufflehog_3.101.0_linux_arm64.tar.gz",
+        "sha256": "24238c8ce1fd697755db00a229378c629e1f99bef43649e26632e845c3dcf0ea",
         "verification": "publisher-sha256"
       },
       "typos": {
