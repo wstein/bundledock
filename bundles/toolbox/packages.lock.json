@@ -87,9 +87,9 @@
         "verification": "publisher-sha256"
       },
       "fzf": {
-        "version": "v0.76.0",
-        "url": "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-linux_amd64.tar.gz",
-        "sha256": "7eb7b8db41cd3d996979cc816e79221613aa841ab895943b4156fca44177d4a5",
+        "version": "v0.77.0",
+        "url": "https://github.com/junegunn/fzf/releases/download/v0.77.0/fzf-0.77.0-linux_amd64.tar.gz",
+        "sha256": "20d43040c0e5f188a0c7b24590dd77b7a8ad511dadd37407312ecbdeb7a28831",
         "verification": "publisher-sha256"
       },
       "gh": {
@@ -189,9 +189,9 @@
         "verification": "publisher-sha256"
       },
       "mise": {
-        "version": "v2026.12.19",
-        "url": "https://github.com/jdx/mise/releases/download/v2026.12.19/mise-v2026.12.19-linux-x64-musl",
-        "sha256": "4ff1aba15019dae345e9122bb24242bcee633282e6387575b16249392e6883d8",
+        "version": "v2026.12.20",
+        "url": "https://github.com/jdx/mise/releases/download/v2026.12.20/mise-v2026.12.20-linux-x64-musl",
+        "sha256": "63d08daaabe51755df5898e78af662b297ce6b86ecb78f703682a139cfe26b58",
         "verification": "publisher-sha256"
       },
       "misspell": {
@@ -225,9 +225,9 @@
         "verification": "publisher-sha256"
       },
       "regctl": {
-        "version": "v0.12.0",
-        "url": "https://github.com/regclient/regclient/releases/download/v0.12.0/regctl-linux-amd64",
-        "sha256": "5d29de7d03b04b50e03d7504bf57430d0d0cb434ffa126989b09960f1b0180e4",
+        "version": "v0.12.1",
+        "url": "https://github.com/regclient/regclient/releases/download/v0.12.1/regctl-linux-amd64",
+        "sha256": "8dce4cda2c628b0eda89665f7dbaf7fbbeeef0a9cd4b248a31d310ecad447fe6",
         "verification": "publisher-sha256"
       },
       "rg": {
@@ -433,9 +433,9 @@
         "verification": "publisher-sha256"
       },
       "fzf": {
-        "version": "v0.76.0",
-        "url": "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-linux_arm64.tar.gz",
-        "sha256": "1c392676742a34bbadbfd8d8b5223836016a6da9afdc35e6785e32d57d5e85b4",
+        "version": "v0.77.0",
+        "url": "https://github.com/junegunn/fzf/releases/download/v0.77.0/fzf-0.77.0-linux_arm64.tar.gz",
+        "sha256": "9411e9793b2f01e355b01ff20e9ebf31eed485b8ff85c9fd9ce0e8ef22f52c3e",
         "verification": "publisher-sha256"
       },
       "gh": {
@@ -535,9 +535,9 @@
         "verification": "publisher-sha256"
       },
       "mise": {
-        "version": "v2026.12.19",
-        "url": "https://github.com/jdx/mise/releases/download/v2026.12.19/mise-v2026.12.19-linux-arm64-musl",
-        "sha256": "d792df71d8966fa77f8b22b8194ed619ada55903ff0ccd9aea417515db21f5d2",
+        "version": "v2026.12.20",
+        "url": "https://github.com/jdx/mise/releases/download/v2026.12.20/mise-v2026.12.20-linux-arm64-musl",
+        "sha256": "2879442b45397d454a972501f24b8e1970e7b33ab5e7107580c3c5b64a86d1a1",
         "verification": "publisher-sha256"
       },
       "misspell": {
@@ -571,9 +571,9 @@
         "verification": "publisher-sha256"
       },
       "regctl": {
-        "version": "v0.12.0",
-        "url": "https://github.com/regclient/regclient/releases/download/v0.12.0/regctl-linux-arm64",
-        "sha256": "e9fff169d2e659241f04d385306d1c2bf057d2e0de607367c9f7506c9787014d",
+        "version": "v0.12.1",
+        "url": "https://github.com/regclient/regclient/releases/download/v0.12.1/regctl-linux-arm64",
+        "sha256": "b26f2e3dfee27037291766f2b43ad5f7d83f2799bc8829e35b3899ea91f4b3ad",
         "verification": "publisher-sha256"
       },
       "rg": {
