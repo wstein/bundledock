@@ -23,9 +23,9 @@
         "verification": "publisher-sha256"
       },
       "fastfetch": {
-        "version": "2.73.1",
-        "url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.1/fastfetch-linux-amd64.tar.gz",
-        "sha256": "2d767ae15277135cb3eafb9b2b03db1f59670b6722bf70a4defbdff2a86ec30e",
+        "version": "2.74.0",
+        "url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.74.0/fastfetch-linux-amd64.tar.gz",
+        "sha256": "bda5df839315a261a5795b72e62d3ac8cceb76bcfb72449be9325d2b3bc2f1d8",
         "verification": "publisher-sha256"
       },
       "helix": {
@@ -73,9 +73,9 @@
         "verification": "publisher-sha256"
       },
       "fastfetch": {
-        "version": "2.73.1",
-        "url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.1/fastfetch-linux-aarch64.tar.gz",
-        "sha256": "3bec241616475d39bc98d1e039e6e01ebc5ed108a990f5daedd0f7f35159c9d6",
+        "version": "2.74.0",
+        "url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.74.0/fastfetch-linux-aarch64.tar.gz",
+        "sha256": "d4accc5b12911020246163bf361affd0df2e6493fa360b466ba166816abc9b9f",
         "verification": "publisher-sha256"
       },
       "helix": {
