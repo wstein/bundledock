@@ -1,5 +1,5 @@
 {
- "nixpkgs_rev": "c844c734907996d0ba3628f9b4815934b41e6248",
+ "nixpkgs_rev": "2996381a2e5e795cb45c4fa0d24255d4684a71f1",
  "platforms": {
   "amd64": {
    "/nix/store/0cv2bk6y3m1rk80ynvz54nm2giyrggpp-libxcrypt-4.5.2": {
