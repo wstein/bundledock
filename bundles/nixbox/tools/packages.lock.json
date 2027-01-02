@@ -35,9 +35,9 @@
         "verification": "publisher-sha256"
       },
       "leaf": {
-        "version": "1.29.4",
-        "url": "https://github.com/RivoLink/leaf/releases/download/1.29.4/leaf-linux-x86_64",
-        "sha256": "bb66159dad979061ec270dc693ffcf45129fe771430f4d3e4a1803eec9e1f2a9",
+        "version": "1.29.5",
+        "url": "https://github.com/RivoLink/leaf/releases/download/1.29.5/leaf-linux-x86_64",
+        "sha256": "fda6ad68a18ac85f0c4b08d30cf693eb82d5c1fff3c1b71e9cf41a333bbd01b9",
         "verification": "publisher-sha256"
       },
       "zizmor": {
@@ -85,9 +85,9 @@
         "verification": "publisher-sha256"
       },
       "leaf": {
-        "version": "1.29.4",
-        "url": "https://github.com/RivoLink/leaf/releases/download/1.29.4/leaf-linux-arm64",
-        "sha256": "e248e4c2673dde56c876e619c2b56577246f5f9cf1fe5f2ac6430493839d85dd",
+        "version": "1.29.5",
+        "url": "https://github.com/RivoLink/leaf/releases/download/1.29.5/leaf-linux-arm64",
+        "sha256": "679681927804df7accebb5cbaa2046df4a22e160bc8f1d9fab794746e864010e",
         "verification": "publisher-sha256"
       },
       "zizmor": {
